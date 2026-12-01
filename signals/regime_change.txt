@@ -4,15 +4,15 @@
 "CASTA DIVA GROUP"	"CDG.MI"	"Commercial Services"	NA	2026-11-25	1
 "CEMENTIR HOLDING"	"CEM.MI"	"Non-Energy Minerals"	NA	2026-11-25	1
 "TALEA GROUP"	"TALEA.MI"	"Retail Trade"	NA	2026-11-25	1
+"BRUNELLO CUCINELLI"	"BC.MI"	"Consumer Non-Durables"	"si"	2026-11-25	-1
 "SNAM"	"SRG.MI"	"Utilities"	"si"	2026-11-25	-1
 "TERNA"	"TRN.MI"	"Utilities"	"si"	2026-11-25	-1
 "MET.EXTRA GROUP"	"MET.MI"	"Finance"	NA	2026-11-24	1
 "ESPRINET"	"PRT.MI"	"Distribution Services"	"si"	2026-11-24	1
 "MAIRE"	"MAIRE.MI"	"Industrial Services"	"si"	2026-11-24	-1
 "EVISO"	"EVISO.MI"	"Utilities"	NA	2026-11-23	1
-"MONCLER"	"MONC.MI"	"Consumer Non-Durables"	"si"	2026-11-23	-1
 "PLANETEL"	"PLN.MI"	"Communications"	NA	2026-11-20	1
-"AVIO"	"AVIO.MI"	"Electronic Technology"	NA	2026-11-18	1
+"AVIO"	"AVIO.MI"	"Electronic Technology"	NA	2026-11-17	1
 "ENAV"	"ENAV.MI"	"Transportation"	"si"	2026-11-13	1
 "DBA GROUP"	"DBA.MI"	"Industrial Services"	NA	2026-11-12	1
 "PHARMANUTRA"	"PHN.MI"	"Health Technology"	NA	2026-11-12	1
@@ -30,13 +30,12 @@
 "ERG"	"ERG.MI"	"Utilities"	"si"	2026-10-23	1
 "SALVATORE FERRAGAMO"	"SFER.MI"	"Consumer Non-Durables"	"si"	2026-10-23	-1
 "BANCA GENERALI"	"BGN.MI"	"Finance"	"si"	2026-10-21	1
+"SANLORENZO"	"SL.MI"	"Consumer Durables"	NA	2026-10-20	1
 "D'AMICO"	"DIS.MI"	"Transportation"	NA	2026-10-14	1
-"SAIPEM"	"SPM.MI"	"Industrial Services"	"si"	2026-10-14	-1
 "BANCA MONTE PASCHI SIENA"	"BMPS.MI"	"Finance"	NA	2026-10-07	1
 "PRYSMIAN"	"PRY.MI"	"Producer Manufacturing"	"si"	2026-10-02	-1
 "FINCANTIERI"	"FCT.MI"	"Producer Manufacturing"	"si"	2026-09-29	1
 "DE'LONGHI"	"DLG.MI"	"Consumer Durables"	NA	2026-09-15	1
-"BRUNELLO CUCINELLI"	"BC.MI"	"Consumer Non-Durables"	"si"	2026-09-15	-1
 "AMPLIFON"	"AMP.MI"	"Distribution Services"	"si"	2026-09-11	1
 "EXPERT.AI"	"EXAI.MI"	"Technology Services"	NA	2026-09-09	1
 "OMER"	"OMER.MI"	"Producer Manufacturing"	NA	2026-08-28	1
@@ -52,6 +51,7 @@
 "SECO"	"IOT.MI"	"Electronic Technology"	NA	2026-06-26	1
 "REPLY"	"REY.MI"	"Commercial Services"	"si"	2026-06-25	-1
 "TESMEC"	"TES.MI"	"Producer Manufacturing"	NA	2026-06-19	1
+"MONCLER"	"MONC.MI"	"Consumer Non-Durables"	"si"	2026-06-11	-1
 "BCO DESIO BRIANZA"	"BDB.MI"	"Finance"	NA	2026-06-10	1
 "CREDEM"	"CE.MI"	"Finance"	NA	2026-06-09	1
 "INTESA SANPAOLO"	"ISP.MI"	"Finance"	"si"	2026-06-08	1
@@ -71,6 +71,7 @@ NA	"LLY.DE"	NA	NA	2026-04-29	1
 "STAR7"	"STAR7.MI"	"Industrial Services"	NA	2026-02-19	1
 "ITALGAS"	"IG.MI"	"Utilities"	"si"	2026-02-18	-1
 "WEBUILD"	"WBD.MI"	"Industrial Services"	"si"	2026-01-23	-1
+"SAIPEM"	"SPM.MI"	"Industrial Services"	"si"	2026-01-20	1
 "TECHNOPROBE"	"TPRO.MI"	"Electronic Technology"	NA	2025-11-28	1
 "DIRECTA SIM"	"D.MI"	"Finance"	NA	2025-11-21	1
 "NEODECORTECH"	"NDT.MI"	"Process Industries"	NA	2025-11-14	1
