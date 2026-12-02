@@ -1,4 +1,5 @@
 "ticker"	"name"	"date_last_change"	"method"	"signal"
+"BRE.MI"	"BREMBO"	2026-12-01	"rbo_100"	-1
 "ENEL.MI"	"ENEL"	2026-11-25	"rbo_100"	1
 "HER.MI"	"HERA"	2026-11-25	"rbo_100"	1
 "TGYM.MI"	"TECHNOGYM"	2026-11-19	"rbo_100"	1
@@ -17,9 +18,7 @@
 "RACE.MI"	"FERRARI"	2026-07-30	"rbo_100"	1
 "REY.MI"	"REPLY"	2026-07-30	"rbo_100"	1
 "BAMI.MI"	"BANCO BPM"	2026-06-17	"rbo_100"	1
-"MAIRE.MI"	"MAIRE"	2026-06-11	"rbo_100"	-1
 "TRN.MI"	"TERNA"	2026-06-01	"rbo_100"	-1
-"BRE.MI"	"BREMBO"	2026-05-29	"rbo_100"	1
 "IG.MI"	"ITALGAS"	2026-05-15	"rbo_100"	-1
 "LDO.MI"	"LEONARDO"	2026-05-11	"rbo_100"	-1
 "ACE.MI"	"ACEA"	2026-04-15	"rbo_100"	-1
