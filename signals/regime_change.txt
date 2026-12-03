@@ -1,5 +1,6 @@
 "name"	"ticker"	"sector"	"marginabile"	"date_regime_change"	"rrg"
 "PROMOTICA"	"PMT.MI"	"Commercial Services"	NA	2026-12-02	1
+"BREMBO"	"BRE.MI"	"Producer Manufacturing"	"si"	2026-12-02	0
 "SANLORENZO"	"SL.MI"	"Consumer Durables"	NA	2026-11-30	1
 "GENERALFINANCE"	"GF.MI"	"Finance"	NA	2026-11-26	1
 "BANCO BPM"	"BAMI.MI"	"Finance"	"si"	2026-11-26	-1
@@ -17,9 +18,9 @@
 "AVIO"	"AVIO.MI"	"Electronic Technology"	NA	2026-11-17	1
 "ENAV"	"ENAV.MI"	"Transportation"	"si"	2026-11-13	1
 "DBA GROUP"	"DBA.MI"	"Industrial Services"	NA	2026-11-12	1
+"PHARMANUTRA"	"PHN.MI"	"Health Technology"	NA	2026-11-12	1
 "ENERVIT"	"ENV.MI"	"Health Technology"	NA	2026-11-11	1
 "GEFRAN"	"GE.MI"	"Electronic Technology"	NA	2026-11-11	1
-"PHARMANUTRA"	"PHN.MI"	"Health Technology"	NA	2026-11-10	1
 "ERREDUE"	"RDUE.MI"	"Producer Manufacturing"	NA	2026-11-10	1
 "LUVE"	"LUVE.MI"	"Producer Manufacturing"	NA	2026-11-09	1
 "NEWLAT FOOD"	"NWL.MI"	"Consumer Non-Durables"	NA	2026-11-09	1
@@ -27,7 +28,7 @@
 "EUROTECH"	"ETH.MI"	"Electronic Technology"	NA	2026-11-06	1
 "FOPE"	"FPE.MI"	"Consumer Durables"	NA	2026-11-06	1
 "SOL"	"SOL.MI"	"Process Industries"	NA	2026-11-05	1
-"BREMBO"	"BRE.MI"	"Producer Manufacturing"	"si"	2026-10-30	-1
+"UNIPOL"	"UNI.MI"	"Finance"	"si"	2026-11-05	-1
 "A2A"	"A2A.MI"	"Utilities"	"si"	2026-10-26	-1
 "ERG"	"ERG.MI"	"Utilities"	"si"	2026-10-23	1
 "SALVATORE FERRAGAMO"	"SFER.MI"	"Consumer Non-Durables"	"si"	2026-10-23	-1
@@ -105,7 +106,6 @@ NA	"IGD.MI"	NA	NA	2024-11-14	1
 "PIOVAN"	"PVN.MI"	"Producer Manufacturing"	NA	2024-05-14	1
 "BANCA MEDIOLANUM"	"BMED.MI"	"Finance"	"si"	2024-04-23	1
 "OVS"	"OVS.MI"	"Retail Trade"	"si"	2024-04-17	1
-"UNIPOL"	"UNI.MI"	"Finance"	"si"	2024-02-15	1
 "TOD'S"	"TOD.MI"	"Consumer Non-Durables"	NA	2024-02-12	1
 "INTERPUMP GROUP"	"IP.MI"	"Producer Manufacturing"	"si"	2024-02-02	-1
 "SARAS"	"SRS.MI"	"Energy Minerals"	"si"	2023-10-25	1

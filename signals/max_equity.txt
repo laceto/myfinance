@@ -219,6 +219,7 @@
 "MFEA.MI"	"rbo_100"	NA
 "MFEB.MI"	"rbo_100"	NA
 "MFT.MI"	"rbo_100"	NA
+"MGS.MI"	"rbo_100"	NA
 "MIT.MI"	"rbo_100"	NA
 "MN.MI"	"rbo_100"	NA
 "MNL.MI"	"rbo_100"	NA

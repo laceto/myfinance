@@ -1,5 +1,4 @@
 "name"	"ticker"	"date_regime_change"	"date_last_change"	"sector"	"last_day_score"	"date_last_swing_r"
-"BREMBO"	"BRE.MI"	2026-10-30	2026-12-01	"Producer Manufacturing"	-3	2026-10-30
 "PRYSMIAN"	"PRY.MI"	2026-10-02	2026-10-15	"Producer Manufacturing"	-1	2026-10-02
 "ITALGAS"	"IG.MI"	2026-02-18	2026-05-15	"Utilities"	-1	2026-11-25
 "IREN"	"IRE.MI"	2022-06-21	2025-10-31	"Utilities"	-3	2026-10-22
