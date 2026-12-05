@@ -1,4 +1,5 @@
 "name"	"ticker"	"date_regime_change"	"rrg"	"date_last_change"	"method"	"signal"
+"SANLORENZO"	"SL.MI"	2026-11-30	1	2026-12-03	"rtt_5020"	1
 "MET.EXTRA GROUP"	"MET.MI"	2026-11-24	1	2026-12-02	"rsma_50100150"	1
 "EVISO"	"EVISO.MI"	2026-11-23	1	2026-11-30	"rsma_50100150"	1
 "PLANETEL"	"PLN.MI"	2026-11-20	1	2026-12-03	"rtt_5020"	1
