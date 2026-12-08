@@ -1,7 +1,6 @@
 "name"	"ticker"	"sector"	"marginabile"	"date_regime_change"	"rrg"
 "PROMOTICA"	"PMT.MI"	"Commercial Services"	NA	2026-12-02	1
 "BREMBO"	"BRE.MI"	"Producer Manufacturing"	"si"	2026-12-02	0
-"SANLORENZO"	"SL.MI"	"Consumer Durables"	NA	2026-11-30	1
 "GENERALFINANCE"	"GF.MI"	"Finance"	NA	2026-11-26	1
 "BANCO BPM"	"BAMI.MI"	"Finance"	"si"	2026-11-26	-1
 "CASTA DIVA GROUP"	"CDG.MI"	"Commercial Services"	NA	2026-11-25	1
@@ -17,9 +16,10 @@
 "PLANETEL"	"PLN.MI"	"Communications"	NA	2026-11-20	1
 "AVIO"	"AVIO.MI"	"Electronic Technology"	NA	2026-11-17	1
 "ENAV"	"ENAV.MI"	"Transportation"	"si"	2026-11-13	1
+"GAROFALO HEALTH CARE"	"GHC.MI"	"Health Services"	NA	2026-11-13	1
 "DBA GROUP"	"DBA.MI"	"Industrial Services"	NA	2026-11-12	1
+"ENERVIT"	"ENV.MI"	"Health Technology"	NA	2026-11-12	1
 "PHARMANUTRA"	"PHN.MI"	"Health Technology"	NA	2026-11-12	1
-"ENERVIT"	"ENV.MI"	"Health Technology"	NA	2026-11-11	1
 "GEFRAN"	"GE.MI"	"Electronic Technology"	NA	2026-11-11	1
 "ERREDUE"	"RDUE.MI"	"Producer Manufacturing"	NA	2026-11-10	1
 "LUVE"	"LUVE.MI"	"Producer Manufacturing"	NA	2026-11-09	1
@@ -33,6 +33,7 @@
 "ERG"	"ERG.MI"	"Utilities"	"si"	2026-10-23	1
 "SALVATORE FERRAGAMO"	"SFER.MI"	"Consumer Non-Durables"	"si"	2026-10-23	-1
 "BANCA GENERALI"	"BGN.MI"	"Finance"	"si"	2026-10-21	1
+"SANLORENZO"	"SL.MI"	"Consumer Durables"	NA	2026-10-20	1
 "D'AMICO"	"DIS.MI"	"Transportation"	NA	2026-10-14	1
 "BANCA MONTE PASCHI SIENA"	"BMPS.MI"	"Finance"	NA	2026-10-07	1
 "PRYSMIAN"	"PRY.MI"	"Producer Manufacturing"	"si"	2026-10-02	-1
@@ -73,7 +74,6 @@ NA	"LLY.DE"	NA	NA	2026-04-29	1
 "WEBUILD"	"WBD.MI"	"Industrial Services"	"si"	2026-01-23	-1
 "SAIPEM"	"SPM.MI"	"Industrial Services"	"si"	2026-01-20	1
 "TECHNOPROBE"	"TPRO.MI"	"Electronic Technology"	NA	2025-11-28	1
-"DIRECTA SIM"	"D.MI"	"Finance"	NA	2025-11-21	1
 "NEODECORTECH"	"NDT.MI"	"Process Industries"	NA	2025-11-14	1
 "SOLUTIONS CAPITAL MANAGEMENT SIM"	"SCM.MI"	"Finance"	NA	2025-11-14	1
 "EL.EN"	"ELN.MI"	"Health Technology"	NA	2025-11-13	1
