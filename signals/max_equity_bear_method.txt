@@ -1,5 +1,6 @@
 "ticker"	"name"	"date_last_change"	"method"	"signal"
 "BRE.MI"	"BREMBO"	2026-12-01	"rbo_100"	-1
+"MAIRE.MI"	"MAIRE"	2026-12-01	"rbo_100"	1
 "ENEL.MI"	"ENEL"	2026-11-25	"rbo_100"	1
 "HER.MI"	"HERA"	2026-11-25	"rbo_100"	1
 "TGYM.MI"	"TECHNOGYM"	2026-11-19	"rbo_100"	1
