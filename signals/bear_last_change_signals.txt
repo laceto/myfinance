@@ -1,9 +1,10 @@
 "rrg"	"ticker"	"name"	"marginabile"	"last_day_score"	"date_last_change"
--1	"MAIRE.MI"	"MAIRE"	"si"	-1	2026-12-07
+NA	"LDO.MI"	"LEONARDO"	"si"	-3	2026-12-08
+NA	"BC.MI"	"BRUNELLO CUCINELLI"	"si"	0	2026-12-08
+NA	"MARR.MI"	"MARR"	"si"	1	2026-12-08
 NA	"TGYM.MI"	"TECHNOGYM"	"si"	-1	2026-12-07
-NA	"LDO.MI"	"LEONARDO"	"si"	-1	2026-12-04
+-1	"MAIRE.MI"	"MAIRE"	"si"	-1	2026-12-07
 NA	"JUVE.MI"	"JUVENTUS FC"	"si"	0	2026-12-04
-NA	"MARR.MI"	"MARR"	"si"	0	2026-12-04
 NA	"HER.MI"	"HERA"	"si"	0	2026-12-03
 NA	"WBD.MI"	"WEBUILD"	"si"	1	2026-12-03
 0	"BRE.MI"	"BREMBO"	"si"	-2	2026-12-02
@@ -12,7 +13,6 @@ NA	"INW.MI"	"INWIT"	"si"	1	2026-12-01
 NA	"A2A.MI"	"A2A"	"si"	1	2026-11-27
 -1	"BAMI.MI"	"BANCO BPM"	"si"	-3	2026-11-26
 NA	"TRN.MI"	"TERNA"	"si"	-2	2026-11-26
-NA	"BC.MI"	"BRUNELLO CUCINELLI"	"si"	1	2026-11-26
 -1	"SRG.MI"	"SNAM"	"si"	-2	2026-11-25
 NA	"ENEL.MI"	"ENEL"	"si"	-1	2026-11-25
 NA	"IG.MI"	"ITALGAS"	"si"	-1	2026-11-25
