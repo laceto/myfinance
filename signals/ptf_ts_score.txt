@@ -11,7 +11,7 @@
 "Producer Manufacturing"	"DANIELI & C"	"DAN.MI"	1	1	1	1	1
 "Finance"	"FINECOBANK"	"FBK.MI"	-1	0	0	0	0
 "Producer Manufacturing"	"FINCANTIERI"	"FCT.MI"	5	5	5	5	3
-"Utilities"	"ITALGAS"	"IG.MI"	-3	-1	-1	-1	-1
+"Utilities"	"ITALGAS"	"IG.MI"	-1	-1	-1	-1	-1
 "Finance"	"INTESA SANPAOLO"	"ISP.MI"	-1	-1	-1	-1	-1
 "Producer Manufacturing"	"LUVE"	"LUVE.MI"	2	2	2	2	2
 "Industrial Services"	"MAIRE"	"MAIRE.MI"	-1	-1	1	1	1
