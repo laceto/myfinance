@@ -1,9 +1,8 @@
 "rrg"	"ticker"	"name"	"marginabile"	"last_day_score"	"date_last_change"
-NA	"ACE.MI"	"ACEA"	"si"	-2	2026-12-16
-NA	"BC.MI"	"BRUNELLO CUCINELLI"	"si"	-1	2026-12-16
+NA	"ACE.MI"	"ACEA"	"si"	-2	2026-12-15
+NA	"BC.MI"	"BRUNELLO CUCINELLI"	"si"	-1	2026-12-15
 NA	"IG.MI"	"ITALGAS"	"si"	-3	2026-12-14
 NA	"BSS.MI"	"BIESSE"	"si"	0	2026-12-14
-NA	"FCT.MI"	"FINCANTIERI"	"si"	1	2026-12-14
 NA	"BGN.MI"	"BANCA GENERALI"	"si"	-3	2026-12-11
 NA	"ANIM.MI"	"ANIMA HOLDING"	"si"	-3	2026-12-11
 NA	"BAMI.MI"	"BANCO BPM"	"si"	-1	2026-12-11

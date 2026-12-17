@@ -1,7 +1,6 @@
 "ticker"	"name"	"date_last_change"	"method"	"signal"
 "ANIM.MI"	"ANIMA HOLDING"	2026-12-11	"rbo_100"	-1
 "BGN.MI"	"BANCA GENERALI"	2026-12-11	"rbo_100"	-1
-"FCT.MI"	"FINCANTIERI"	2026-12-08	"rbo_100"	1
 "BRE.MI"	"BREMBO"	2026-12-01	"rbo_100"	-1
 "MAIRE.MI"	"MAIRE"	2026-12-01	"rbo_100"	1
 "ENEL.MI"	"ENEL"	2026-11-25	"rbo_100"	1
