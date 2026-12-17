@@ -1,4 +1,5 @@
 "name"	"ticker"	"date_regime_change"	"date_last_change"	"sector"	"last_day_score"	"date_last_swing_r"
+"BRUNELLO CUCINELLI"	"BC.MI"	2026-11-25	2026-12-17	"Consumer Non-Durables"	-3	2026-11-25
 "BANCA GENERALI"	"BGN.MI"	2026-08-20	2026-12-11	"Finance"	-3	2026-08-20
 "ANIMA HOLDING"	"ANIM.MI"	2025-07-23	2026-12-11	"Finance"	-3	2026-03-03
 "PRYSMIAN"	"PRY.MI"	2026-10-02	2026-10-15	"Producer Manufacturing"	-1	2026-10-02
