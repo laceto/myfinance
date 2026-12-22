@@ -6,7 +6,6 @@
 "SANLORENZO"	"SL.MI"	"Consumer Durables"	NA	2026-12-16	1
 "LEONARDO"	"LDO.MI"	"Electronic Technology"	"si"	2026-12-16	-1
 "MAIRE"	"MAIRE.MI"	"Industrial Services"	"si"	2026-12-16	-1
-"LONGINO&CARDENAL"	"LON.MI"	"Consumer Services"	NA	2026-12-15	1
 "BANCA MONTE PASCHI SIENA"	"BMPS.MI"	"Finance"	NA	2026-12-11	1
 "NEXI"	"NEXI.MI"	"Finance"	"si"	2026-12-11	1
 "UNIPOL"	"UNI.MI"	"Finance"	"si"	2026-12-09	1

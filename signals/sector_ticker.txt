@@ -75,33 +75,33 @@
 "Health Technology"	0.785714285714286	"LABORATORIO FARMACEUTICO ERFO"	"ERFO.MI"	-1	NA
 "Health Technology"	0.785714285714286	"SVAS BIOSANA"	"SVS.MI"	-3	NA
 "Health Technology"	0.785714285714286	"ULISSE BIOMED"	"UBM.MI"	-3	NA
-"Consumer Services"	0.703703703703704	"S.S. LAZIO"	"SSL.MI"	5	NA
-"Consumer Services"	0.703703703703704	"LONGINO&CARDENAL"	"LON.MI"	3	NA
-"Consumer Services"	0.703703703703704	"NOTORIOUS PICTURES"	"NPI.MI"	3	NA
-"Consumer Services"	0.703703703703704	"RAI WAY"	"RWAY.MI"	3	NA
-"Consumer Services"	0.703703703703704	"SOCIETA' EDITORIALE IL FATTO"	"SEIF.MI"	3	NA
-"Consumer Services"	0.703703703703704	"FENIX ENTERTAINMENT"	"FNX.MI"	2	NA
-"Consumer Services"	0.703703703703704	"IDNTT"	"IDNTT.MI"	2	NA
-"Consumer Services"	0.703703703703704	"IL SOLE 24 ORE"	"S24.MI"	2	NA
-"Consumer Services"	0.703703703703704	"LUCISANO MEDIA GROUP"	"LMG.MI"	2	NA
-"Consumer Services"	0.703703703703704	"CAIRO COMMUNICATION"	"CAI.MI"	1	NA
-"Consumer Services"	0.703703703703704	"CALTAGIRONE EDIT"	"CED.MI"	1	NA
-"Consumer Services"	0.703703703703704	"CLASS EDITORI"	"CLE.MI"	1	NA
-"Consumer Services"	0.703703703703704	"GAMBERO ROSSO"	"GAMB.MI"	1	NA
-"Consumer Services"	0.703703703703704	"MONRIF"	"MON.MI"	1	NA
-"Consumer Services"	0.703703703703704	"VISIBILIA EDITORE"	"VE.MI"	1	NA
-"Consumer Services"	0.703703703703704	"IERVOLINO & LADY BACARDI ENTERTAINMENT"	"IE.MI"	0	NA
-"Consumer Services"	0.703703703703704	"JUVENTUS FC"	"JUVE.MI"	0	"si"
-"Consumer Services"	0.703703703703704	"DESTINATION ITALIA"	"DIT.MI"	-1	NA
-"Consumer Services"	0.703703703703704	"LEONE FILM GROUP"	"LFG.MI"	-1	NA
-"Consumer Services"	0.703703703703704	"MFE A"	"MFEA.MI"	-1	NA
-"Consumer Services"	0.703703703703704	"MONDADORI EDIT"	"MN.MI"	-1	NA
-"Consumer Services"	0.703703703703704	"MONDO TV"	"MTV.MI"	-1	NA
-"Consumer Services"	0.703703703703704	"MONDO TV FRANCE"	"MTVFR.MI"	-1	NA
-"Consumer Services"	0.703703703703704	"NETWEEK"	"NTW.MI"	-1	NA
-"Consumer Services"	0.703703703703704	"POLIGRAFICI PRINTING"	"POPR.MI"	-1	NA
-"Consumer Services"	0.703703703703704	"RCS MEDIAGROUP"	"RCS.MI"	-1	NA
-"Consumer Services"	0.703703703703704	"I GRANDI VIAGGI"	"IGV.MI"	-3	NA
+"Consumer Services"	0.666666666666667	"S.S. LAZIO"	"SSL.MI"	5	NA
+"Consumer Services"	0.666666666666667	"NOTORIOUS PICTURES"	"NPI.MI"	3	NA
+"Consumer Services"	0.666666666666667	"RAI WAY"	"RWAY.MI"	3	NA
+"Consumer Services"	0.666666666666667	"SOCIETA' EDITORIALE IL FATTO"	"SEIF.MI"	3	NA
+"Consumer Services"	0.666666666666667	"FENIX ENTERTAINMENT"	"FNX.MI"	2	NA
+"Consumer Services"	0.666666666666667	"IDNTT"	"IDNTT.MI"	2	NA
+"Consumer Services"	0.666666666666667	"IL SOLE 24 ORE"	"S24.MI"	2	NA
+"Consumer Services"	0.666666666666667	"LONGINO&CARDENAL"	"LON.MI"	2	NA
+"Consumer Services"	0.666666666666667	"LUCISANO MEDIA GROUP"	"LMG.MI"	2	NA
+"Consumer Services"	0.666666666666667	"CAIRO COMMUNICATION"	"CAI.MI"	1	NA
+"Consumer Services"	0.666666666666667	"CALTAGIRONE EDIT"	"CED.MI"	1	NA
+"Consumer Services"	0.666666666666667	"CLASS EDITORI"	"CLE.MI"	1	NA
+"Consumer Services"	0.666666666666667	"GAMBERO ROSSO"	"GAMB.MI"	1	NA
+"Consumer Services"	0.666666666666667	"MONRIF"	"MON.MI"	1	NA
+"Consumer Services"	0.666666666666667	"VISIBILIA EDITORE"	"VE.MI"	1	NA
+"Consumer Services"	0.666666666666667	"IERVOLINO & LADY BACARDI ENTERTAINMENT"	"IE.MI"	0	NA
+"Consumer Services"	0.666666666666667	"JUVENTUS FC"	"JUVE.MI"	0	"si"
+"Consumer Services"	0.666666666666667	"DESTINATION ITALIA"	"DIT.MI"	-1	NA
+"Consumer Services"	0.666666666666667	"LEONE FILM GROUP"	"LFG.MI"	-1	NA
+"Consumer Services"	0.666666666666667	"MFE A"	"MFEA.MI"	-1	NA
+"Consumer Services"	0.666666666666667	"MONDADORI EDIT"	"MN.MI"	-1	NA
+"Consumer Services"	0.666666666666667	"MONDO TV"	"MTV.MI"	-1	NA
+"Consumer Services"	0.666666666666667	"MONDO TV FRANCE"	"MTVFR.MI"	-1	NA
+"Consumer Services"	0.666666666666667	"NETWEEK"	"NTW.MI"	-1	NA
+"Consumer Services"	0.666666666666667	"POLIGRAFICI PRINTING"	"POPR.MI"	-1	NA
+"Consumer Services"	0.666666666666667	"RCS MEDIAGROUP"	"RCS.MI"	-1	NA
+"Consumer Services"	0.666666666666667	"I GRANDI VIAGGI"	"IGV.MI"	-3	NA
 "Industrial Services"	0.666666666666667	"SAIPEM"	"SPM.MI"	5	"si"
 "Industrial Services"	0.666666666666667	"GREENTHESIS"	"GTH.MI"	4	NA
 "Industrial Services"	0.666666666666667	"TREVI FIN IND"	"TFIN.MI"	4	NA
@@ -143,46 +143,46 @@
 "Commercial Services"	0.655172413793103	"PROMOTICA"	"PMT.MI"	-3	NA
 "Commercial Services"	0.655172413793103	"SPINDOX"	"SPN.MI"	-3	NA
 "Commercial Services"	0.655172413793103	"TPS"	"TPS.MI"	-3	NA
-"Producer Manufacturing"	0.55	"BEGHELLI"	"BE.MI"	4	NA
-"Producer Manufacturing"	0.55	"CAREL INDUSTRIES"	"CRL.MI"	3	NA
-"Producer Manufacturing"	0.55	"DANIELI & C"	"DAN.MI"	3	"si"
-"Producer Manufacturing"	0.55	"ERREDUE"	"RDUE.MI"	3	NA
-"Producer Manufacturing"	0.55	"PIOVAN"	"PVN.MI"	3	NA
-"Producer Manufacturing"	0.55	"SOGEFI"	"SGF.MI"	3	NA
-"Producer Manufacturing"	0.55	"TESMEC"	"TES.MI"	3	NA
-"Producer Manufacturing"	0.55	"ATON GREEN STORAGE"	"ATON.MI"	2	NA
-"Producer Manufacturing"	0.55	"LUVE"	"LUVE.MI"	2	NA
-"Producer Manufacturing"	0.55	"OMER"	"OMER.MI"	2	NA
-"Producer Manufacturing"	0.55	"OSAI AUTOMATION SYSTEM"	"OSA.MI"	2	NA
-"Producer Manufacturing"	0.55	"RACING FORCE"	"RFG.MI"	2	NA
-"Producer Manufacturing"	0.55	"CIR"	"CIR.MI"	1	NA
-"Producer Manufacturing"	0.55	"CLABO"	"CLABO.MI"	1	NA
-"Producer Manufacturing"	0.55	"FERVI"	"FVI.MI"	1	NA
-"Producer Manufacturing"	0.55	"FIDIA"	"FDA.MI"	1	NA
-"Producer Manufacturing"	0.55	"FINCANTIERI"	"FCT.MI"	1	"si"
-"Producer Manufacturing"	0.55	"ILPRA"	"ILP.MI"	1	NA
-"Producer Manufacturing"	0.55	"INTERPUMP GROUP"	"IP.MI"	1	"si"
-"Producer Manufacturing"	0.55	"SALCEF GROUP"	"SCF.MI"	1	NA
-"Producer Manufacturing"	0.55	"SCIUKER FRAMES"	"SCK.MI"	1	NA
-"Producer Manufacturing"	0.55	"BIESSE"	"BSS.MI"	0	"si"
-"Producer Manufacturing"	0.55	"COFLE"	"CFL.MI"	0	NA
-"Producer Manufacturing"	0.55	"ESAUTOMOTION"	"ESAU.MI"	0	NA
-"Producer Manufacturing"	0.55	"GEL"	"GEL.MI"	0	NA
-"Producer Manufacturing"	0.55	"GIBUS"	"GBUS.MI"	0	NA
-"Producer Manufacturing"	0.55	"IRCE"	"IRC.MI"	0	NA
-"Producer Manufacturing"	0.55	"SAES GETTERS"	"SG.MI"	0	NA
-"Producer Manufacturing"	0.55	"TENAX INTERNATIONAL"	"TNX.MI"	0	NA
-"Producer Manufacturing"	0.55	"COMER INDUSTRIES"	"COM.MI"	-1	NA
-"Producer Manufacturing"	0.55	"FILA"	"FILA.MI"	-1	NA
-"Producer Manufacturing"	0.55	"LANDI RENZO"	"LNDR.MI"	-1	NA
-"Producer Manufacturing"	0.55	"NUSCO"	"NUS.MI"	-1	NA
-"Producer Manufacturing"	0.55	"PRYSMIAN"	"PRY.MI"	-1	"si"
-"Producer Manufacturing"	0.55	"VIMI FASTENERS"	"VIM.MI"	-1	NA
-"Producer Manufacturing"	0.55	"BREMBO"	"BRE.MI"	-2	"si"
-"Producer Manufacturing"	0.55	"INDEL B"	"INDB.MI"	-2	NA
-"Producer Manufacturing"	0.55	"ARISTON HOLDING"	"ARIS.MI"	-3	NA
-"Producer Manufacturing"	0.55	"MARZOCCHI POMPE"	"MARP.MI"	-3	NA
-"Producer Manufacturing"	0.55	"SIT"	"SIT.MI"	-3	NA
+"Producer Manufacturing"	0.525	"BEGHELLI"	"BE.MI"	4	NA
+"Producer Manufacturing"	0.525	"CAREL INDUSTRIES"	"CRL.MI"	3	NA
+"Producer Manufacturing"	0.525	"DANIELI & C"	"DAN.MI"	3	"si"
+"Producer Manufacturing"	0.525	"ERREDUE"	"RDUE.MI"	3	NA
+"Producer Manufacturing"	0.525	"PIOVAN"	"PVN.MI"	3	NA
+"Producer Manufacturing"	0.525	"SOGEFI"	"SGF.MI"	3	NA
+"Producer Manufacturing"	0.525	"TESMEC"	"TES.MI"	3	NA
+"Producer Manufacturing"	0.525	"ATON GREEN STORAGE"	"ATON.MI"	2	NA
+"Producer Manufacturing"	0.525	"LUVE"	"LUVE.MI"	2	NA
+"Producer Manufacturing"	0.525	"OMER"	"OMER.MI"	2	NA
+"Producer Manufacturing"	0.525	"OSAI AUTOMATION SYSTEM"	"OSA.MI"	2	NA
+"Producer Manufacturing"	0.525	"RACING FORCE"	"RFG.MI"	2	NA
+"Producer Manufacturing"	0.525	"CIR"	"CIR.MI"	1	NA
+"Producer Manufacturing"	0.525	"CLABO"	"CLABO.MI"	1	NA
+"Producer Manufacturing"	0.525	"FERVI"	"FVI.MI"	1	NA
+"Producer Manufacturing"	0.525	"FIDIA"	"FDA.MI"	1	NA
+"Producer Manufacturing"	0.525	"FINCANTIERI"	"FCT.MI"	1	"si"
+"Producer Manufacturing"	0.525	"ILPRA"	"ILP.MI"	1	NA
+"Producer Manufacturing"	0.525	"INTERPUMP GROUP"	"IP.MI"	1	"si"
+"Producer Manufacturing"	0.525	"SALCEF GROUP"	"SCF.MI"	1	NA
+"Producer Manufacturing"	0.525	"SCIUKER FRAMES"	"SCK.MI"	1	NA
+"Producer Manufacturing"	0.525	"BIESSE"	"BSS.MI"	0	"si"
+"Producer Manufacturing"	0.525	"COFLE"	"CFL.MI"	0	NA
+"Producer Manufacturing"	0.525	"ESAUTOMOTION"	"ESAU.MI"	0	NA
+"Producer Manufacturing"	0.525	"GIBUS"	"GBUS.MI"	0	NA
+"Producer Manufacturing"	0.525	"IRCE"	"IRC.MI"	0	NA
+"Producer Manufacturing"	0.525	"SAES GETTERS"	"SG.MI"	0	NA
+"Producer Manufacturing"	0.525	"TENAX INTERNATIONAL"	"TNX.MI"	0	NA
+"Producer Manufacturing"	0.525	"COMER INDUSTRIES"	"COM.MI"	-1	NA
+"Producer Manufacturing"	0.525	"FILA"	"FILA.MI"	-1	NA
+"Producer Manufacturing"	0.525	"GEL"	"GEL.MI"	-1	NA
+"Producer Manufacturing"	0.525	"LANDI RENZO"	"LNDR.MI"	-1	NA
+"Producer Manufacturing"	0.525	"NUSCO"	"NUS.MI"	-1	NA
+"Producer Manufacturing"	0.525	"PRYSMIAN"	"PRY.MI"	-1	"si"
+"Producer Manufacturing"	0.525	"VIMI FASTENERS"	"VIM.MI"	-1	NA
+"Producer Manufacturing"	0.525	"BREMBO"	"BRE.MI"	-2	"si"
+"Producer Manufacturing"	0.525	"INDEL B"	"INDB.MI"	-2	NA
+"Producer Manufacturing"	0.525	"ARISTON HOLDING"	"ARIS.MI"	-3	NA
+"Producer Manufacturing"	0.525	"MARZOCCHI POMPE"	"MARP.MI"	-3	NA
+"Producer Manufacturing"	0.525	"SIT"	"SIT.MI"	-3	NA
 "Health Services"	0.5	"HEALTH ITALIA"	"HI.MI"	5	NA
 "Health Services"	0.5	"INTERNATIONAL CARE COMPANY"	"ICC.MI"	0	NA
 "Health Services"	0.5	"GAROFALO HEALTH CARE"	"GHC.MI"	-1	NA
@@ -329,14 +329,14 @@ NA	0	NA	"NOV.DE"	-1	NA
 "Finance"	-0.12	"DIRECTA SIM"	"D.MI"	-3	NA
 "Finance"	-0.12	"FIRST CAPITAL"	"FIC.MI"	-3	NA
 "Finance"	-0.12	"ZEST"	"ZEST.MI"	-3	NA
-"Distribution Services"	-0.5	"AMPLIFON"	"AMP.MI"	3	"si"
-"Distribution Services"	-0.5	"MARR"	"MARR.MI"	1	"si"
-"Distribution Services"	-0.5	"SOLID WORLD GROUP"	"S3D.MI"	1	NA
-"Distribution Services"	-0.5	"ORSERO"	"ORS.MI"	0	NA
-"Distribution Services"	-0.5	"CONFINVEST"	"CFV.MI"	-1	NA
-"Distribution Services"	-0.5	"ESPRINET"	"PRT.MI"	-1	"si"
-"Distribution Services"	-0.5	"SESA"	"SES.MI"	-3	NA
-"Distribution Services"	-0.5	"COMPAGNIA DEI CARAIBI"	"TIME.MI"	-4	NA
+"Distribution Services"	-0.75	"AMPLIFON"	"AMP.MI"	3	"si"
+"Distribution Services"	-0.75	"MARR"	"MARR.MI"	1	"si"
+"Distribution Services"	-0.75	"ORSERO"	"ORS.MI"	0	NA
+"Distribution Services"	-0.75	"CONFINVEST"	"CFV.MI"	-1	NA
+"Distribution Services"	-0.75	"ESPRINET"	"PRT.MI"	-1	"si"
+"Distribution Services"	-0.75	"SOLID WORLD GROUP"	"S3D.MI"	-1	NA
+"Distribution Services"	-0.75	"SESA"	"SES.MI"	-3	NA
+"Distribution Services"	-0.75	"COMPAGNIA DEI CARAIBI"	"TIME.MI"	-4	NA
 "Utilities"	-0.95	"GAS PLUS"	"GSP.MI"	5	NA
 "Utilities"	-0.95	"ESI"	"ESIGM.MI"	2	NA
 "Utilities"	-0.95	"EVISO"	"EVISO.MI"	2	NA
