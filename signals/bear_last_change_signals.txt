@@ -1,4 +1,5 @@
 "rrg"	"ticker"	"name"	"marginabile"	"last_day_score"	"date_last_change"
+NA	"HER.MI"	"HERA"	"si"	-1	2026-12-23
 -1	"MAIRE.MI"	"MAIRE"	"si"	-1	2026-12-22
 NA	"BAMI.MI"	"BANCO BPM"	"si"	0	2026-12-22
 NA	"ENEL.MI"	"ENEL"	"si"	1	2026-12-22
@@ -8,7 +9,6 @@ NA	"BGN.MI"	"BANCA GENERALI"	"si"	-1	2026-12-21
 NA	"A2A.MI"	"A2A"	"si"	-1	2026-12-18
 NA	"WBD.MI"	"WEBUILD"	"si"	-1	2026-12-18
 NA	"BC.MI"	"BRUNELLO CUCINELLI"	"si"	-1	2026-12-18
-NA	"HER.MI"	"HERA"	"si"	-2	2026-12-17
 NA	"ACE.MI"	"ACEA"	"si"	-2	2026-12-15
 NA	"IG.MI"	"ITALGAS"	"si"	-3	2026-12-14
 NA	"BSS.MI"	"BIESSE"	"si"	0	2026-12-14
