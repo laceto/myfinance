@@ -1,49 +1,49 @@
 "sector"	"sector_score"	"name"	"ticker"	"ticker_score"	"marginabile"
 "Energy Minerals"	2.5	"ENI"	"ENI.MI"	3	"si"
 "Energy Minerals"	2.5	"SARAS"	"SRS.MI"	2	"si"
-"Electronic Technology"	1.6875	"AVIO"	"AVIO.MI"	5	NA
-"Electronic Technology"	1.6875	"COMAL"	"CML.MI"	5	NA
-"Electronic Technology"	1.6875	"GVS"	"GVS.MI"	5	NA
-"Electronic Technology"	1.6875	"OFFICINA STELLARE"	"OS.MI"	5	NA
-"Electronic Technology"	1.6875	"SECO"	"IOT.MI"	4	NA
-"Electronic Technology"	1.6875	"LEONARDO"	"LDO.MI"	3	"si"
-"Electronic Technology"	1.6875	"MATICA FINTEC"	"MFT.MI"	3	NA
-"Electronic Technology"	1.6875	"DATALOGIC"	"DAL.MI"	2	"si"
-"Electronic Technology"	1.6875	"TECHNOPROBE"	"TPRO.MI"	2	NA
-"Electronic Technology"	1.6875	"POWERSOFT"	"PWS.MI"	1	NA
-"Electronic Technology"	1.6875	"CEMBRE"	"CMB.MI"	0	NA
-"Electronic Technology"	1.6875	"EEMS"	"EEMS.MI"	0	NA
-"Electronic Technology"	1.6875	"OLIDATA"	"OLI.MI"	-1	NA
-"Electronic Technology"	1.6875	"ANTARES VISION"	"AV.MI"	-2	NA
-"Electronic Technology"	1.6875	"GEFRAN"	"GE.MI"	-2	NA
-"Electronic Technology"	1.6875	"EUROTECH"	"ETH.MI"	-3	NA
-"Consumer Durables"	1.22222222222222	"DE'LONGHI"	"DLG.MI"	5	NA
-"Consumer Durables"	1.22222222222222	"FOPE"	"FPE.MI"	5	NA
-"Consumer Durables"	1.22222222222222	"IVECO GROUP"	"IVG.MI"	5	NA
-"Consumer Durables"	1.22222222222222	"SANLORENZO"	"SL.MI"	5	NA
-"Consumer Durables"	1.22222222222222	"BIALETTI INDUSTRIE"	"BIA.MI"	4	NA
-"Consumer Durables"	1.22222222222222	"PIRELLI & C"	"PIRC.MI"	4	NA
-"Consumer Durables"	1.22222222222222	"SOMEC"	"SOM.MI"	4	NA
-"Consumer Durables"	1.22222222222222	"CELLULARLINE"	"CELL.MI"	3	NA
-"Consumer Durables"	1.22222222222222	"FERRARI"	"RACE.MI"	3	"si"
-"Consumer Durables"	1.22222222222222	"PIAGGIO"	"PIA.MI"	3	NA
-"Consumer Durables"	1.22222222222222	"ILLA"	"ILLA.MI"	2	NA
-"Consumer Durables"	1.22222222222222	"PININFARINA SPA"	"PINF.MI"	2	NA
-"Consumer Durables"	1.22222222222222	"GISMONDI 1754"	"GIS.MI"	1	NA
-"Consumer Durables"	1.22222222222222	"EDILIZIACROBATICA"	"EDAC.MI"	0	NA
-"Consumer Durables"	1.22222222222222	"IMMSI"	"IMS.MI"	0	NA
-"Consumer Durables"	1.22222222222222	"SABAF"	"SAB.MI"	0	NA
-"Consumer Durables"	1.22222222222222	"THE ITALIAN SEA GROUP"	"TISG.MI"	0	NA
-"Consumer Durables"	1.22222222222222	"ASKOLL EVA"	"EVA.MI"	-1	NA
-"Consumer Durables"	1.22222222222222	"CALEFFI"	"CLF.MI"	-1	NA
-"Consumer Durables"	1.22222222222222	"ELICA"	"ELC.MI"	-1	NA
-"Consumer Durables"	1.22222222222222	"EMAK"	"EM.MI"	-1	NA
-"Consumer Durables"	1.22222222222222	"PIQUADRO"	"PQ.MI"	-1	NA
-"Consumer Durables"	1.22222222222222	"RADICI"	"RAD.MI"	-1	NA
-"Consumer Durables"	1.22222222222222	"STELLANTIS"	"STLAM.MI"	-1	NA
-"Consumer Durables"	1.22222222222222	"ZUCCHI"	"ZUC.MI"	-1	NA
-"Consumer Durables"	1.22222222222222	"TECHNOGYM"	"TGYM.MI"	-2	"si"
-"Consumer Durables"	1.22222222222222	"B&C SPEAKERS"	"BEC.MI"	-3	NA
+"Electronic Technology"	1.5625	"AVIO"	"AVIO.MI"	5	NA
+"Electronic Technology"	1.5625	"COMAL"	"CML.MI"	5	NA
+"Electronic Technology"	1.5625	"GVS"	"GVS.MI"	5	NA
+"Electronic Technology"	1.5625	"OFFICINA STELLARE"	"OS.MI"	5	NA
+"Electronic Technology"	1.5625	"SECO"	"IOT.MI"	4	NA
+"Electronic Technology"	1.5625	"MATICA FINTEC"	"MFT.MI"	3	NA
+"Electronic Technology"	1.5625	"DATALOGIC"	"DAL.MI"	2	"si"
+"Electronic Technology"	1.5625	"TECHNOPROBE"	"TPRO.MI"	2	NA
+"Electronic Technology"	1.5625	"LEONARDO"	"LDO.MI"	1	"si"
+"Electronic Technology"	1.5625	"POWERSOFT"	"PWS.MI"	1	NA
+"Electronic Technology"	1.5625	"CEMBRE"	"CMB.MI"	0	NA
+"Electronic Technology"	1.5625	"EEMS"	"EEMS.MI"	0	NA
+"Electronic Technology"	1.5625	"OLIDATA"	"OLI.MI"	-1	NA
+"Electronic Technology"	1.5625	"ANTARES VISION"	"AV.MI"	-2	NA
+"Electronic Technology"	1.5625	"GEFRAN"	"GE.MI"	-2	NA
+"Electronic Technology"	1.5625	"EUROTECH"	"ETH.MI"	-3	NA
+"Consumer Durables"	1.14814814814815	"DE'LONGHI"	"DLG.MI"	5	NA
+"Consumer Durables"	1.14814814814815	"FOPE"	"FPE.MI"	5	NA
+"Consumer Durables"	1.14814814814815	"SANLORENZO"	"SL.MI"	5	NA
+"Consumer Durables"	1.14814814814815	"BIALETTI INDUSTRIE"	"BIA.MI"	4	NA
+"Consumer Durables"	1.14814814814815	"PIRELLI & C"	"PIRC.MI"	4	NA
+"Consumer Durables"	1.14814814814815	"SOMEC"	"SOM.MI"	4	NA
+"Consumer Durables"	1.14814814814815	"CELLULARLINE"	"CELL.MI"	3	NA
+"Consumer Durables"	1.14814814814815	"FERRARI"	"RACE.MI"	3	"si"
+"Consumer Durables"	1.14814814814815	"IVECO GROUP"	"IVG.MI"	3	NA
+"Consumer Durables"	1.14814814814815	"PIAGGIO"	"PIA.MI"	3	NA
+"Consumer Durables"	1.14814814814815	"ILLA"	"ILLA.MI"	2	NA
+"Consumer Durables"	1.14814814814815	"PININFARINA SPA"	"PINF.MI"	2	NA
+"Consumer Durables"	1.14814814814815	"GISMONDI 1754"	"GIS.MI"	1	NA
+"Consumer Durables"	1.14814814814815	"EDILIZIACROBATICA"	"EDAC.MI"	0	NA
+"Consumer Durables"	1.14814814814815	"IMMSI"	"IMS.MI"	0	NA
+"Consumer Durables"	1.14814814814815	"SABAF"	"SAB.MI"	0	NA
+"Consumer Durables"	1.14814814814815	"THE ITALIAN SEA GROUP"	"TISG.MI"	0	NA
+"Consumer Durables"	1.14814814814815	"ASKOLL EVA"	"EVA.MI"	-1	NA
+"Consumer Durables"	1.14814814814815	"CALEFFI"	"CLF.MI"	-1	NA
+"Consumer Durables"	1.14814814814815	"ELICA"	"ELC.MI"	-1	NA
+"Consumer Durables"	1.14814814814815	"EMAK"	"EM.MI"	-1	NA
+"Consumer Durables"	1.14814814814815	"PIQUADRO"	"PQ.MI"	-1	NA
+"Consumer Durables"	1.14814814814815	"RADICI"	"RAD.MI"	-1	NA
+"Consumer Durables"	1.14814814814815	"STELLANTIS"	"STLAM.MI"	-1	NA
+"Consumer Durables"	1.14814814814815	"ZUCCHI"	"ZUC.MI"	-1	NA
+"Consumer Durables"	1.14814814814815	"TECHNOGYM"	"TGYM.MI"	-2	"si"
+"Consumer Durables"	1.14814814814815	"B&C SPEAKERS"	"BEC.MI"	-3	NA
 "Retail Trade"	1.11111111111111	"UNIEURO"	"UNIR.MI"	5	"si"
 "Retail Trade"	1.11111111111111	"BELLINI NAUTICA"	"BELL.MI"	3	NA
 "Retail Trade"	1.11111111111111	"TALEA GROUP"	"TALEA.MI"	3	NA
@@ -177,28 +177,6 @@
 "Non-Energy Minerals"	0.333333333333333	"FRANCHI UMBERTO MARMI"	"FUM.MI"	-1	NA
 "Non-Energy Minerals"	0.333333333333333	"KME GROUP"	"KME.MI"	-1	NA
 "Non-Energy Minerals"	0.333333333333333	"BUZZI"	"BZU.MI"	-2	NA
-"Consumer Non-Durables"	0.272727272727273	"CENTRALE DEL LATTE D'ITALIA"	"CLI.MI"	5	NA
-"Consumer Non-Durables"	0.272727272727273	"NEWLAT FOOD"	"NWL.MI"	5	NA
-"Consumer Non-Durables"	0.272727272727273	"CAMPARI"	"CPR.MI"	3	"si"
-"Consumer Non-Durables"	0.272727272727273	"INTERCOS"	"ICOS.MI"	3	NA
-"Consumer Non-Durables"	0.272727272727273	"TOD'S"	"TOD.MI"	3	NA
-"Consumer Non-Durables"	0.272727272727273	"BIOERA"	"BIE.MI"	1	NA
-"Consumer Non-Durables"	0.272727272727273	"ITALIAN WINE BRANDS"	"IWB.MI"	1	NA
-"Consumer Non-Durables"	0.272727272727273	"MASI AGRICOLA"	"MASI.MI"	0	NA
-"Consumer Non-Durables"	0.272727272727273	"MONNALISA"	"MNL.MI"	0	NA
-"Consumer Non-Durables"	0.272727272727273	"PATTERN"	"PTR.MI"	0	NA
-"Consumer Non-Durables"	0.272727272727273	"VALSOIA"	"VLS.MI"	0	NA
-"Consumer Non-Durables"	0.272727272727273	"AEFFE"	"AEF.MI"	-1	NA
-"Consumer Non-Durables"	0.272727272727273	"BRUNELLO CUCINELLI"	"BC.MI"	-1	"si"
-"Consumer Non-Durables"	0.272727272727273	"CSP INT IND CALZE"	"CSP.MI"	-1	NA
-"Consumer Non-Durables"	0.272727272727273	"GEOX"	"GEO.MI"	-1	NA
-"Consumer Non-Durables"	0.272727272727273	"IIG"	"IIG.MI"	-1	NA
-"Consumer Non-Durables"	0.272727272727273	"ITALMOBILIARE"	"ITM.MI"	-1	NA
-"Consumer Non-Durables"	0.272727272727273	"MONCLER"	"MONC.MI"	-1	"si"
-"Consumer Non-Durables"	0.272727272727273	"RATTI"	"RAT.MI"	-1	NA
-"Consumer Non-Durables"	0.272727272727273	"SALVATORE FERRAGAMO"	"SFER.MI"	-1	"si"
-"Consumer Non-Durables"	0.272727272727273	"HIGH QUALITY FOOD"	"HQF.MI"	-2	NA
-"Consumer Non-Durables"	0.272727272727273	"CULTI MILANO"	"CULT.MI"	-4	NA
 "Health Services"	0.25	"HEALTH ITALIA"	"HI.MI"	5	NA
 "Health Services"	0.25	"INTERNATIONAL CARE COMPANY"	"ICC.MI"	0	NA
 "Health Services"	0.25	"GAROFALO HEALTH CARE"	"GHC.MI"	-1	NA
@@ -285,6 +263,28 @@
 "Process Industries"	0.181818181818182	"SACCHERIA F.LLI FRANCESCHETTI"	"SAC.MI"	-1	NA
 "Process Industries"	0.181818181818182	"ZIGNAGO VETRO"	"ZV.MI"	-2	NA
 "Process Industries"	0.181818181818182	"NEODECORTECH"	"NDT.MI"	-3	NA
+"Consumer Non-Durables"	0.181818181818182	"CENTRALE DEL LATTE D'ITALIA"	"CLI.MI"	5	NA
+"Consumer Non-Durables"	0.181818181818182	"NEWLAT FOOD"	"NWL.MI"	5	NA
+"Consumer Non-Durables"	0.181818181818182	"CAMPARI"	"CPR.MI"	3	"si"
+"Consumer Non-Durables"	0.181818181818182	"INTERCOS"	"ICOS.MI"	3	NA
+"Consumer Non-Durables"	0.181818181818182	"TOD'S"	"TOD.MI"	3	NA
+"Consumer Non-Durables"	0.181818181818182	"BIOERA"	"BIE.MI"	1	NA
+"Consumer Non-Durables"	0.181818181818182	"ITALIAN WINE BRANDS"	"IWB.MI"	1	NA
+"Consumer Non-Durables"	0.181818181818182	"MONNALISA"	"MNL.MI"	0	NA
+"Consumer Non-Durables"	0.181818181818182	"PATTERN"	"PTR.MI"	0	NA
+"Consumer Non-Durables"	0.181818181818182	"VALSOIA"	"VLS.MI"	0	NA
+"Consumer Non-Durables"	0.181818181818182	"AEFFE"	"AEF.MI"	-1	NA
+"Consumer Non-Durables"	0.181818181818182	"BRUNELLO CUCINELLI"	"BC.MI"	-1	"si"
+"Consumer Non-Durables"	0.181818181818182	"CSP INT IND CALZE"	"CSP.MI"	-1	NA
+"Consumer Non-Durables"	0.181818181818182	"GEOX"	"GEO.MI"	-1	NA
+"Consumer Non-Durables"	0.181818181818182	"IIG"	"IIG.MI"	-1	NA
+"Consumer Non-Durables"	0.181818181818182	"ITALMOBILIARE"	"ITM.MI"	-1	NA
+"Consumer Non-Durables"	0.181818181818182	"MONCLER"	"MONC.MI"	-1	"si"
+"Consumer Non-Durables"	0.181818181818182	"RATTI"	"RAT.MI"	-1	NA
+"Consumer Non-Durables"	0.181818181818182	"SALVATORE FERRAGAMO"	"SFER.MI"	-1	"si"
+"Consumer Non-Durables"	0.181818181818182	"HIGH QUALITY FOOD"	"HQF.MI"	-2	NA
+"Consumer Non-Durables"	0.181818181818182	"MASI AGRICOLA"	"MASI.MI"	-2	NA
+"Consumer Non-Durables"	0.181818181818182	"CULTI MILANO"	"CULT.MI"	-4	NA
 "Technology Services"	0.0769230769230769	"ALMAWAVE"	"AIW.MI"	5	NA
 "Technology Services"	0.0769230769230769	"CY4GATE"	"CY4.MI"	5	NA
 "Technology Services"	0.0769230769230769	"NVP"	"NVP.MI"	5	NA

@@ -1,5 +1,4 @@
 "name"	"ticker"	"sector"	"marginabile"	"date_regime_change"	"rrg"
-"IVECO GROUP"	"IVG.MI"	"Consumer Durables"	NA	2026-12-23	1
 "MAIRE"	"MAIRE.MI"	"Industrial Services"	"si"	2026-12-22	-1
 "CELLULARLINE"	"CELL.MI"	"Consumer Durables"	NA	2026-12-21	1
 "GISMONDI 1754"	"GIS.MI"	"Consumer Durables"	NA	2026-12-21	1
@@ -7,20 +6,19 @@
 "CENTRALE DEL LATTE D'ITALIA"	"CLI.MI"	"Consumer Non-Durables"	NA	2026-12-16	1
 "LUVE"	"LUVE.MI"	"Producer Manufacturing"	NA	2026-12-16	1
 "SANLORENZO"	"SL.MI"	"Consumer Durables"	NA	2026-12-16	1
+"LEONARDO"	"LDO.MI"	"Electronic Technology"	"si"	2026-12-16	-1
 "BANCA MONTE PASCHI SIENA"	"BMPS.MI"	"Finance"	NA	2026-12-11	1
 "NEXI"	"NEXI.MI"	"Finance"	"si"	2026-12-11	1
-"LEONARDO"	"LDO.MI"	"Electronic Technology"	"si"	2026-12-10	1
 "UNIPOL"	"UNI.MI"	"Finance"	"si"	2026-12-09	1
-"MASI AGRICOLA"	"MASI.MI"	"Consumer Non-Durables"	NA	2026-12-02	1
 "BREMBO"	"BRE.MI"	"Producer Manufacturing"	"si"	2026-12-02	0
 "BANCO BPM"	"BAMI.MI"	"Finance"	"si"	2026-11-26	-1
 "CASTA DIVA GROUP"	"CDG.MI"	"Commercial Services"	NA	2026-11-25	1
 "CEMENTIR HOLDING"	"CEM.MI"	"Non-Energy Minerals"	NA	2026-11-25	1
+"DBA GROUP"	"DBA.MI"	"Industrial Services"	NA	2026-11-25	1
 "TALEA GROUP"	"TALEA.MI"	"Retail Trade"	NA	2026-11-25	1
 "BRUNELLO CUCINELLI"	"BC.MI"	"Consumer Non-Durables"	"si"	2026-11-25	-1
 "SNAM"	"SRG.MI"	"Utilities"	"si"	2026-11-25	-1
 "TERNA"	"TRN.MI"	"Utilities"	"si"	2026-11-25	-1
-"DBA GROUP"	"DBA.MI"	"Industrial Services"	NA	2026-11-24	1
 "MET.EXTRA GROUP"	"MET.MI"	"Finance"	NA	2026-11-24	1
 "EVISO"	"EVISO.MI"	"Utilities"	NA	2026-11-23	1
 "PLANETEL"	"PLN.MI"	"Communications"	NA	2026-11-20	1
