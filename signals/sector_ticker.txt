@@ -1,49 +1,22 @@
 "sector"	"sector_score"	"name"	"ticker"	"ticker_score"	"marginabile"
 "Energy Minerals"	2.5	"ENI"	"ENI.MI"	3	"si"
 "Energy Minerals"	2.5	"SARAS"	"SRS.MI"	2	"si"
-"Electronic Technology"	1.5625	"AVIO"	"AVIO.MI"	5	NA
-"Electronic Technology"	1.5625	"COMAL"	"CML.MI"	5	NA
-"Electronic Technology"	1.5625	"GVS"	"GVS.MI"	5	NA
-"Electronic Technology"	1.5625	"OFFICINA STELLARE"	"OS.MI"	5	NA
-"Electronic Technology"	1.5625	"SECO"	"IOT.MI"	4	NA
-"Electronic Technology"	1.5625	"MATICA FINTEC"	"MFT.MI"	3	NA
-"Electronic Technology"	1.5625	"DATALOGIC"	"DAL.MI"	2	"si"
-"Electronic Technology"	1.5625	"TECHNOPROBE"	"TPRO.MI"	2	NA
-"Electronic Technology"	1.5625	"LEONARDO"	"LDO.MI"	1	"si"
-"Electronic Technology"	1.5625	"POWERSOFT"	"PWS.MI"	1	NA
-"Electronic Technology"	1.5625	"CEMBRE"	"CMB.MI"	0	NA
-"Electronic Technology"	1.5625	"EEMS"	"EEMS.MI"	0	NA
-"Electronic Technology"	1.5625	"OLIDATA"	"OLI.MI"	-1	NA
-"Electronic Technology"	1.5625	"ANTARES VISION"	"AV.MI"	-2	NA
-"Electronic Technology"	1.5625	"GEFRAN"	"GE.MI"	-2	NA
-"Electronic Technology"	1.5625	"EUROTECH"	"ETH.MI"	-3	NA
-"Consumer Durables"	1.14814814814815	"DE'LONGHI"	"DLG.MI"	5	NA
-"Consumer Durables"	1.14814814814815	"FOPE"	"FPE.MI"	5	NA
-"Consumer Durables"	1.14814814814815	"SANLORENZO"	"SL.MI"	5	NA
-"Consumer Durables"	1.14814814814815	"BIALETTI INDUSTRIE"	"BIA.MI"	4	NA
-"Consumer Durables"	1.14814814814815	"PIRELLI & C"	"PIRC.MI"	4	NA
-"Consumer Durables"	1.14814814814815	"SOMEC"	"SOM.MI"	4	NA
-"Consumer Durables"	1.14814814814815	"CELLULARLINE"	"CELL.MI"	3	NA
-"Consumer Durables"	1.14814814814815	"FERRARI"	"RACE.MI"	3	"si"
-"Consumer Durables"	1.14814814814815	"IVECO GROUP"	"IVG.MI"	3	NA
-"Consumer Durables"	1.14814814814815	"PIAGGIO"	"PIA.MI"	3	NA
-"Consumer Durables"	1.14814814814815	"ILLA"	"ILLA.MI"	2	NA
-"Consumer Durables"	1.14814814814815	"PININFARINA SPA"	"PINF.MI"	2	NA
-"Consumer Durables"	1.14814814814815	"GISMONDI 1754"	"GIS.MI"	1	NA
-"Consumer Durables"	1.14814814814815	"EDILIZIACROBATICA"	"EDAC.MI"	0	NA
-"Consumer Durables"	1.14814814814815	"IMMSI"	"IMS.MI"	0	NA
-"Consumer Durables"	1.14814814814815	"SABAF"	"SAB.MI"	0	NA
-"Consumer Durables"	1.14814814814815	"THE ITALIAN SEA GROUP"	"TISG.MI"	0	NA
-"Consumer Durables"	1.14814814814815	"ASKOLL EVA"	"EVA.MI"	-1	NA
-"Consumer Durables"	1.14814814814815	"CALEFFI"	"CLF.MI"	-1	NA
-"Consumer Durables"	1.14814814814815	"ELICA"	"ELC.MI"	-1	NA
-"Consumer Durables"	1.14814814814815	"EMAK"	"EM.MI"	-1	NA
-"Consumer Durables"	1.14814814814815	"PIQUADRO"	"PQ.MI"	-1	NA
-"Consumer Durables"	1.14814814814815	"RADICI"	"RAD.MI"	-1	NA
-"Consumer Durables"	1.14814814814815	"STELLANTIS"	"STLAM.MI"	-1	NA
-"Consumer Durables"	1.14814814814815	"ZUCCHI"	"ZUC.MI"	-1	NA
-"Consumer Durables"	1.14814814814815	"TECHNOGYM"	"TGYM.MI"	-2	"si"
-"Consumer Durables"	1.14814814814815	"B&C SPEAKERS"	"BEC.MI"	-3	NA
+"Electronic Technology"	1.625	"AVIO"	"AVIO.MI"	5	NA
+"Electronic Technology"	1.625	"COMAL"	"CML.MI"	5	NA
+"Electronic Technology"	1.625	"GVS"	"GVS.MI"	5	NA
+"Electronic Technology"	1.625	"OFFICINA STELLARE"	"OS.MI"	5	NA
+"Electronic Technology"	1.625	"SECO"	"IOT.MI"	4	NA
+"Electronic Technology"	1.625	"LEONARDO"	"LDO.MI"	3	"si"
+"Electronic Technology"	1.625	"DATALOGIC"	"DAL.MI"	2	"si"
+"Electronic Technology"	1.625	"MATICA FINTEC"	"MFT.MI"	2	NA
+"Electronic Technology"	1.625	"TECHNOPROBE"	"TPRO.MI"	2	NA
+"Electronic Technology"	1.625	"POWERSOFT"	"PWS.MI"	1	NA
+"Electronic Technology"	1.625	"CEMBRE"	"CMB.MI"	0	NA
+"Electronic Technology"	1.625	"EEMS"	"EEMS.MI"	0	NA
+"Electronic Technology"	1.625	"OLIDATA"	"OLI.MI"	-1	NA
+"Electronic Technology"	1.625	"ANTARES VISION"	"AV.MI"	-2	NA
+"Electronic Technology"	1.625	"GEFRAN"	"GE.MI"	-2	NA
+"Electronic Technology"	1.625	"EUROTECH"	"ETH.MI"	-3	NA
 "Retail Trade"	1.11111111111111	"UNIEURO"	"UNIR.MI"	5	"si"
 "Retail Trade"	1.11111111111111	"BELLINI NAUTICA"	"BELL.MI"	3	NA
 "Retail Trade"	1.11111111111111	"TALEA GROUP"	"TALEA.MI"	3	NA
@@ -53,68 +26,87 @@
 "Retail Trade"	1.11111111111111	"FARMACOSMO"	"COSMO.MI"	0	NA
 "Retail Trade"	1.11111111111111	"IVS GROUP"	"IVS.MI"	0	NA
 "Retail Trade"	1.11111111111111	"GIGLIO.COM"	"GCOM.MI"	-3	NA
-"Health Technology"	1	"EL.EN"	"ELN.MI"	5	NA
-"Health Technology"	1	"SHEDIR PHARMA GROUP"	"SHE.MI"	5	NA
-"Health Technology"	1	"SAFILO GROUP"	"SFL.MI"	4	"si"
-"Health Technology"	1	"DIASORIN"	"DIA.MI"	3	"si"
-"Health Technology"	1	"PHARMANUTRA"	"PHN.MI"	3	NA
-"Health Technology"	1	"ARTERRA BIOSCIENCE"	"ARBS.MI"	1	NA
-"Health Technology"	1	"PHILOGEN"	"PHIL.MI"	1	NA
-"Health Technology"	1	"FINE FOODS & PHARMACEUTICALS NTM"	"FF.MI"	0	NA
-"Health Technology"	1	"FRIULCHEM"	"FCM.MI"	0	NA
-"Health Technology"	1	"RECORDATI ORD"	"REC.MI"	0	NA
-"Health Technology"	1	"ENERVIT"	"ENV.MI"	-1	NA
-"Health Technology"	1	"LABORATORIO FARMACEUTICO ERFO"	"ERFO.MI"	-1	NA
-"Health Technology"	1	"SVAS BIOSANA"	"SVS.MI"	-3	NA
-"Health Technology"	1	"ULISSE BIOMED"	"UBM.MI"	-3	NA
-"Transportation"	1	"ENAV"	"ENAV.MI"	5	"si"
-"Transportation"	1	"D'AMICO"	"DIS.MI"	4	NA
-"Transportation"	1	"FNM"	"FNM.MI"	2	NA
-"Transportation"	1	"AUTOSTRADE MERID"	"AUTME.MI"	1	NA
-"Transportation"	1	"LINDBERGH"	"LDB.MI"	1	NA
-"Transportation"	1	"AEROPORTO GUGLIELMO MARCONI DI BOLOGNA"	"ADB.MI"	0	NA
-"Transportation"	1	"TOSCANA AEROPORTI"	"TYA.MI"	-2	NA
-"Transportation"	1	"TRAWELL CO"	"TWL.MI"	-3	NA
-"Producer Manufacturing"	0.75	"LUVE"	"LUVE.MI"	5	NA
-"Producer Manufacturing"	0.75	"BEGHELLI"	"BE.MI"	4	NA
-"Producer Manufacturing"	0.75	"CIR"	"CIR.MI"	3	NA
-"Producer Manufacturing"	0.75	"DANIELI & C"	"DAN.MI"	3	"si"
-"Producer Manufacturing"	0.75	"ERREDUE"	"RDUE.MI"	3	NA
-"Producer Manufacturing"	0.75	"OMER"	"OMER.MI"	3	NA
-"Producer Manufacturing"	0.75	"PIOVAN"	"PVN.MI"	3	NA
-"Producer Manufacturing"	0.75	"SOGEFI"	"SGF.MI"	3	NA
-"Producer Manufacturing"	0.75	"ATON GREEN STORAGE"	"ATON.MI"	2	NA
-"Producer Manufacturing"	0.75	"CAREL INDUSTRIES"	"CRL.MI"	2	NA
-"Producer Manufacturing"	0.75	"ILPRA"	"ILP.MI"	2	NA
-"Producer Manufacturing"	0.75	"OSAI AUTOMATION SYSTEM"	"OSA.MI"	2	NA
-"Producer Manufacturing"	0.75	"RACING FORCE"	"RFG.MI"	2	NA
-"Producer Manufacturing"	0.75	"TESMEC"	"TES.MI"	2	NA
-"Producer Manufacturing"	0.75	"CLABO"	"CLABO.MI"	1	NA
-"Producer Manufacturing"	0.75	"FERVI"	"FVI.MI"	1	NA
-"Producer Manufacturing"	0.75	"FIDIA"	"FDA.MI"	1	NA
-"Producer Manufacturing"	0.75	"FINCANTIERI"	"FCT.MI"	1	"si"
-"Producer Manufacturing"	0.75	"INTERPUMP GROUP"	"IP.MI"	1	"si"
-"Producer Manufacturing"	0.75	"SALCEF GROUP"	"SCF.MI"	1	NA
-"Producer Manufacturing"	0.75	"SCIUKER FRAMES"	"SCK.MI"	1	NA
-"Producer Manufacturing"	0.75	"ARISTON HOLDING"	"ARIS.MI"	0	NA
-"Producer Manufacturing"	0.75	"BIESSE"	"BSS.MI"	0	"si"
-"Producer Manufacturing"	0.75	"COFLE"	"CFL.MI"	0	NA
-"Producer Manufacturing"	0.75	"ESAUTOMOTION"	"ESAU.MI"	0	NA
-"Producer Manufacturing"	0.75	"GIBUS"	"GBUS.MI"	0	NA
-"Producer Manufacturing"	0.75	"INDEL B"	"INDB.MI"	0	NA
-"Producer Manufacturing"	0.75	"IRCE"	"IRC.MI"	0	NA
-"Producer Manufacturing"	0.75	"SAES GETTERS"	"SG.MI"	0	NA
-"Producer Manufacturing"	0.75	"TENAX INTERNATIONAL"	"TNX.MI"	0	NA
-"Producer Manufacturing"	0.75	"BREMBO"	"BRE.MI"	-1	"si"
-"Producer Manufacturing"	0.75	"COMER INDUSTRIES"	"COM.MI"	-1	NA
-"Producer Manufacturing"	0.75	"GEL"	"GEL.MI"	-1	NA
-"Producer Manufacturing"	0.75	"LANDI RENZO"	"LNDR.MI"	-1	NA
-"Producer Manufacturing"	0.75	"NUSCO"	"NUS.MI"	-1	NA
-"Producer Manufacturing"	0.75	"PRYSMIAN"	"PRY.MI"	-1	"si"
-"Producer Manufacturing"	0.75	"VIMI FASTENERS"	"VIM.MI"	-1	NA
-"Producer Manufacturing"	0.75	"FILA"	"FILA.MI"	-3	NA
-"Producer Manufacturing"	0.75	"MARZOCCHI POMPE"	"MARP.MI"	-3	NA
-"Producer Manufacturing"	0.75	"SIT"	"SIT.MI"	-3	NA
+"Consumer Durables"	1.07407407407407	"DE'LONGHI"	"DLG.MI"	5	NA
+"Consumer Durables"	1.07407407407407	"FOPE"	"FPE.MI"	5	NA
+"Consumer Durables"	1.07407407407407	"BIALETTI INDUSTRIE"	"BIA.MI"	4	NA
+"Consumer Durables"	1.07407407407407	"PIRELLI & C"	"PIRC.MI"	4	NA
+"Consumer Durables"	1.07407407407407	"SANLORENZO"	"SL.MI"	4	NA
+"Consumer Durables"	1.07407407407407	"SOMEC"	"SOM.MI"	4	NA
+"Consumer Durables"	1.07407407407407	"CELLULARLINE"	"CELL.MI"	3	NA
+"Consumer Durables"	1.07407407407407	"FERRARI"	"RACE.MI"	3	"si"
+"Consumer Durables"	1.07407407407407	"IVECO GROUP"	"IVG.MI"	3	NA
+"Consumer Durables"	1.07407407407407	"PIAGGIO"	"PIA.MI"	3	NA
+"Consumer Durables"	1.07407407407407	"ILLA"	"ILLA.MI"	2	NA
+"Consumer Durables"	1.07407407407407	"PININFARINA SPA"	"PINF.MI"	2	NA
+"Consumer Durables"	1.07407407407407	"EDILIZIACROBATICA"	"EDAC.MI"	0	NA
+"Consumer Durables"	1.07407407407407	"GISMONDI 1754"	"GIS.MI"	0	NA
+"Consumer Durables"	1.07407407407407	"IMMSI"	"IMS.MI"	0	NA
+"Consumer Durables"	1.07407407407407	"SABAF"	"SAB.MI"	0	NA
+"Consumer Durables"	1.07407407407407	"THE ITALIAN SEA GROUP"	"TISG.MI"	0	NA
+"Consumer Durables"	1.07407407407407	"ASKOLL EVA"	"EVA.MI"	-1	NA
+"Consumer Durables"	1.07407407407407	"CALEFFI"	"CLF.MI"	-1	NA
+"Consumer Durables"	1.07407407407407	"ELICA"	"ELC.MI"	-1	NA
+"Consumer Durables"	1.07407407407407	"EMAK"	"EM.MI"	-1	NA
+"Consumer Durables"	1.07407407407407	"PIQUADRO"	"PQ.MI"	-1	NA
+"Consumer Durables"	1.07407407407407	"RADICI"	"RAD.MI"	-1	NA
+"Consumer Durables"	1.07407407407407	"STELLANTIS"	"STLAM.MI"	-1	NA
+"Consumer Durables"	1.07407407407407	"ZUCCHI"	"ZUC.MI"	-1	NA
+"Consumer Durables"	1.07407407407407	"TECHNOGYM"	"TGYM.MI"	-2	"si"
+"Consumer Durables"	1.07407407407407	"B&C SPEAKERS"	"BEC.MI"	-3	NA
+"Producer Manufacturing"	0.775	"LUVE"	"LUVE.MI"	5	NA
+"Producer Manufacturing"	0.775	"BEGHELLI"	"BE.MI"	4	NA
+"Producer Manufacturing"	0.775	"CAREL INDUSTRIES"	"CRL.MI"	3	NA
+"Producer Manufacturing"	0.775	"CIR"	"CIR.MI"	3	NA
+"Producer Manufacturing"	0.775	"DANIELI & C"	"DAN.MI"	3	"si"
+"Producer Manufacturing"	0.775	"ERREDUE"	"RDUE.MI"	3	NA
+"Producer Manufacturing"	0.775	"OMER"	"OMER.MI"	3	NA
+"Producer Manufacturing"	0.775	"PIOVAN"	"PVN.MI"	3	NA
+"Producer Manufacturing"	0.775	"SOGEFI"	"SGF.MI"	3	NA
+"Producer Manufacturing"	0.775	"ATON GREEN STORAGE"	"ATON.MI"	2	NA
+"Producer Manufacturing"	0.775	"ILPRA"	"ILP.MI"	2	NA
+"Producer Manufacturing"	0.775	"OSAI AUTOMATION SYSTEM"	"OSA.MI"	2	NA
+"Producer Manufacturing"	0.775	"RACING FORCE"	"RFG.MI"	2	NA
+"Producer Manufacturing"	0.775	"TESMEC"	"TES.MI"	2	NA
+"Producer Manufacturing"	0.775	"CLABO"	"CLABO.MI"	1	NA
+"Producer Manufacturing"	0.775	"FERVI"	"FVI.MI"	1	NA
+"Producer Manufacturing"	0.775	"FIDIA"	"FDA.MI"	1	NA
+"Producer Manufacturing"	0.775	"FINCANTIERI"	"FCT.MI"	1	"si"
+"Producer Manufacturing"	0.775	"INTERPUMP GROUP"	"IP.MI"	1	"si"
+"Producer Manufacturing"	0.775	"SALCEF GROUP"	"SCF.MI"	1	NA
+"Producer Manufacturing"	0.775	"SCIUKER FRAMES"	"SCK.MI"	1	NA
+"Producer Manufacturing"	0.775	"ARISTON HOLDING"	"ARIS.MI"	0	NA
+"Producer Manufacturing"	0.775	"BIESSE"	"BSS.MI"	0	"si"
+"Producer Manufacturing"	0.775	"COFLE"	"CFL.MI"	0	NA
+"Producer Manufacturing"	0.775	"ESAUTOMOTION"	"ESAU.MI"	0	NA
+"Producer Manufacturing"	0.775	"GIBUS"	"GBUS.MI"	0	NA
+"Producer Manufacturing"	0.775	"INDEL B"	"INDB.MI"	0	NA
+"Producer Manufacturing"	0.775	"IRCE"	"IRC.MI"	0	NA
+"Producer Manufacturing"	0.775	"SAES GETTERS"	"SG.MI"	0	NA
+"Producer Manufacturing"	0.775	"TENAX INTERNATIONAL"	"TNX.MI"	0	NA
+"Producer Manufacturing"	0.775	"BREMBO"	"BRE.MI"	-1	"si"
+"Producer Manufacturing"	0.775	"COMER INDUSTRIES"	"COM.MI"	-1	NA
+"Producer Manufacturing"	0.775	"GEL"	"GEL.MI"	-1	NA
+"Producer Manufacturing"	0.775	"LANDI RENZO"	"LNDR.MI"	-1	NA
+"Producer Manufacturing"	0.775	"MARZOCCHI POMPE"	"MARP.MI"	-1	NA
+"Producer Manufacturing"	0.775	"PRYSMIAN"	"PRY.MI"	-1	"si"
+"Producer Manufacturing"	0.775	"VIMI FASTENERS"	"VIM.MI"	-1	NA
+"Producer Manufacturing"	0.775	"FILA"	"FILA.MI"	-3	NA
+"Producer Manufacturing"	0.775	"NUSCO"	"NUS.MI"	-3	NA
+"Producer Manufacturing"	0.775	"SIT"	"SIT.MI"	-3	NA
+"Health Technology"	0.714285714285714	"EL.EN"	"ELN.MI"	5	NA
+"Health Technology"	0.714285714285714	"SHEDIR PHARMA GROUP"	"SHE.MI"	5	NA
+"Health Technology"	0.714285714285714	"SAFILO GROUP"	"SFL.MI"	4	"si"
+"Health Technology"	0.714285714285714	"DIASORIN"	"DIA.MI"	3	"si"
+"Health Technology"	0.714285714285714	"PHARMANUTRA"	"PHN.MI"	3	NA
+"Health Technology"	0.714285714285714	"PHILOGEN"	"PHIL.MI"	1	NA
+"Health Technology"	0.714285714285714	"FINE FOODS & PHARMACEUTICALS NTM"	"FF.MI"	0	NA
+"Health Technology"	0.714285714285714	"FRIULCHEM"	"FCM.MI"	0	NA
+"Health Technology"	0.714285714285714	"RECORDATI ORD"	"REC.MI"	0	NA
+"Health Technology"	0.714285714285714	"ARTERRA BIOSCIENCE"	"ARBS.MI"	-1	NA
+"Health Technology"	0.714285714285714	"LABORATORIO FARMACEUTICO ERFO"	"ERFO.MI"	-1	NA
+"Health Technology"	0.714285714285714	"ENERVIT"	"ENV.MI"	-3	NA
+"Health Technology"	0.714285714285714	"SVAS BIOSANA"	"SVS.MI"	-3	NA
+"Health Technology"	0.714285714285714	"ULISSE BIOMED"	"UBM.MI"	-3	NA
 "Commercial Services"	0.620689655172414	"CIRCLE"	"CIRC.MI"	5	NA
 "Commercial Services"	0.620689655172414	"ITALIAN EXHIBITION GROUP"	"IEG.MI"	5	NA
 "Commercial Services"	0.620689655172414	"CASTA DIVA GROUP"	"CDG.MI"	4	NA
@@ -131,68 +123,155 @@
 "Commercial Services"	0.620689655172414	"ALFIO BARDOLLA"	"ABTG.MI"	0	NA
 "Commercial Services"	0.620689655172414	"FIERA MILANO"	"FM.MI"	0	NA
 "Commercial Services"	0.620689655172414	"TELESIA"	"TLS.MI"	0	NA
-"Commercial Services"	0.620689655172414	"ALLCORE"	"CORE.MI"	-1	NA
 "Commercial Services"	0.620689655172414	"BASICNET"	"BAN.MI"	-1	NA
 "Commercial Services"	0.620689655172414	"BEEWIZE"	"BWZ.MI"	-1	NA
 "Commercial Services"	0.620689655172414	"DIGITOUCH"	"DGT.MI"	-1	NA
+"Commercial Services"	0.620689655172414	"EPRCOMUNICAZIONE"	"EPRB.MI"	-1	NA
 "Commercial Services"	0.620689655172414	"GPI"	"GPI.MI"	-1	NA
 "Commercial Services"	0.620689655172414	"H-FARM"	"FARM.MI"	-1	NA
 "Commercial Services"	0.620689655172414	"ISCC FINTECH"	"ISC.MI"	-1	NA
 "Commercial Services"	0.620689655172414	"PORTOBELLO"	"POR.MI"	-1	NA
 "Commercial Services"	0.620689655172414	"ALA"	"ALA.MI"	-2	NA
-"Commercial Services"	0.620689655172414	"EPRCOMUNICAZIONE"	"EPRB.MI"	-3	NA
+"Commercial Services"	0.620689655172414	"ALLCORE"	"CORE.MI"	-3	NA
 "Commercial Services"	0.620689655172414	"PROMOTICA"	"PMT.MI"	-3	NA
 "Commercial Services"	0.620689655172414	"SPINDOX"	"SPN.MI"	-3	NA
 "Commercial Services"	0.620689655172414	"TPS"	"TPS.MI"	-3	NA
-"Consumer Services"	0.592592592592593	"S.S. LAZIO"	"SSL.MI"	5	NA
-"Consumer Services"	0.592592592592593	"LONGINO&CARDENAL"	"LON.MI"	3	NA
-"Consumer Services"	0.592592592592593	"NOTORIOUS PICTURES"	"NPI.MI"	3	NA
-"Consumer Services"	0.592592592592593	"RAI WAY"	"RWAY.MI"	3	NA
-"Consumer Services"	0.592592592592593	"FENIX ENTERTAINMENT"	"FNX.MI"	2	NA
-"Consumer Services"	0.592592592592593	"IL SOLE 24 ORE"	"S24.MI"	2	NA
-"Consumer Services"	0.592592592592593	"LUCISANO MEDIA GROUP"	"LMG.MI"	2	NA
-"Consumer Services"	0.592592592592593	"SOCIETA' EDITORIALE IL FATTO"	"SEIF.MI"	2	NA
-"Consumer Services"	0.592592592592593	"CAIRO COMMUNICATION"	"CAI.MI"	1	NA
-"Consumer Services"	0.592592592592593	"GAMBERO ROSSO"	"GAMB.MI"	1	NA
-"Consumer Services"	0.592592592592593	"MONRIF"	"MON.MI"	1	NA
-"Consumer Services"	0.592592592592593	"POLIGRAFICI PRINTING"	"POPR.MI"	1	NA
-"Consumer Services"	0.592592592592593	"VISIBILIA EDITORE"	"VE.MI"	1	NA
-"Consumer Services"	0.592592592592593	"CLASS EDITORI"	"CLE.MI"	0	NA
-"Consumer Services"	0.592592592592593	"DESTINATION ITALIA"	"DIT.MI"	0	NA
-"Consumer Services"	0.592592592592593	"IERVOLINO & LADY BACARDI ENTERTAINMENT"	"IE.MI"	0	NA
-"Consumer Services"	0.592592592592593	"JUVENTUS FC"	"JUVE.MI"	0	"si"
-"Consumer Services"	0.592592592592593	"MONDO TV FRANCE"	"MTVFR.MI"	0	NA
-"Consumer Services"	0.592592592592593	"RCS MEDIAGROUP"	"RCS.MI"	0	NA
-"Consumer Services"	0.592592592592593	"CALTAGIRONE EDIT"	"CED.MI"	-1	NA
-"Consumer Services"	0.592592592592593	"LEONE FILM GROUP"	"LFG.MI"	-1	NA
-"Consumer Services"	0.592592592592593	"MFE A"	"MFEA.MI"	-1	NA
-"Consumer Services"	0.592592592592593	"MONDADORI EDIT"	"MN.MI"	-1	NA
-"Consumer Services"	0.592592592592593	"MONDO TV"	"MTV.MI"	-1	NA
-"Consumer Services"	0.592592592592593	"NETWEEK"	"NTW.MI"	-1	NA
-"Consumer Services"	0.592592592592593	"IDNTT"	"IDNTT.MI"	-2	NA
-"Consumer Services"	0.592592592592593	"I GRANDI VIAGGI"	"IGV.MI"	-3	NA
+"Industrial Services"	0.5	"SAIPEM"	"SPM.MI"	5	"si"
+"Industrial Services"	0.5	"GREENTHESIS"	"GTH.MI"	4	NA
+"Industrial Services"	0.5	"TREVI FIN IND"	"TFIN.MI"	4	NA
+"Industrial Services"	0.5	"FRANCHETTI"	"FCH.MI"	2	NA
+"Industrial Services"	0.5	"DBA GROUP"	"DBA.MI"	1	NA
+"Industrial Services"	0.5	"PLC"	"PLC.MI"	0	NA
+"Industrial Services"	0.5	"ALTEA GREEN POWER"	"AGP.MI"	-1	NA
+"Industrial Services"	0.5	"MAIRE"	"MAIRE.MI"	-1	"si"
+"Industrial Services"	0.5	"WEBUILD"	"WBD.MI"	-1	"si"
+"Industrial Services"	0.5	"A.B.P. NOCIVELLI"	"ABP.MI"	-2	NA
+"Industrial Services"	0.5	"STAR7"	"STAR7.MI"	-2	NA
+"Industrial Services"	0.5	"INNOVATEC"	"INC.MI"	-3	NA
+"Transportation"	0.5	"ENAV"	"ENAV.MI"	5	"si"
+"Transportation"	0.5	"D'AMICO"	"DIS.MI"	4	NA
+"Transportation"	0.5	"AUTOSTRADE MERID"	"AUTME.MI"	1	NA
+"Transportation"	0.5	"AEROPORTO GUGLIELMO MARCONI DI BOLOGNA"	"ADB.MI"	0	NA
+"Transportation"	0.5	"FNM"	"FNM.MI"	0	NA
+"Transportation"	0.5	"LINDBERGH"	"LDB.MI"	-1	NA
+"Transportation"	0.5	"TOSCANA AEROPORTI"	"TYA.MI"	-2	NA
+"Transportation"	0.5	"TRAWELL CO"	"TWL.MI"	-3	NA
+"Consumer Services"	0.333333333333333	"S.S. LAZIO"	"SSL.MI"	5	NA
+"Consumer Services"	0.333333333333333	"LONGINO&CARDENAL"	"LON.MI"	3	NA
+"Consumer Services"	0.333333333333333	"NOTORIOUS PICTURES"	"NPI.MI"	3	NA
+"Consumer Services"	0.333333333333333	"FENIX ENTERTAINMENT"	"FNX.MI"	2	NA
+"Consumer Services"	0.333333333333333	"IL SOLE 24 ORE"	"S24.MI"	2	NA
+"Consumer Services"	0.333333333333333	"LUCISANO MEDIA GROUP"	"LMG.MI"	2	NA
+"Consumer Services"	0.333333333333333	"SOCIETA' EDITORIALE IL FATTO"	"SEIF.MI"	2	NA
+"Consumer Services"	0.333333333333333	"MONRIF"	"MON.MI"	1	NA
+"Consumer Services"	0.333333333333333	"POLIGRAFICI PRINTING"	"POPR.MI"	1	NA
+"Consumer Services"	0.333333333333333	"RAI WAY"	"RWAY.MI"	1	NA
+"Consumer Services"	0.333333333333333	"VISIBILIA EDITORE"	"VE.MI"	1	NA
+"Consumer Services"	0.333333333333333	"CLASS EDITORI"	"CLE.MI"	0	NA
+"Consumer Services"	0.333333333333333	"DESTINATION ITALIA"	"DIT.MI"	0	NA
+"Consumer Services"	0.333333333333333	"IERVOLINO & LADY BACARDI ENTERTAINMENT"	"IE.MI"	0	NA
+"Consumer Services"	0.333333333333333	"JUVENTUS FC"	"JUVE.MI"	0	"si"
+"Consumer Services"	0.333333333333333	"MONDO TV FRANCE"	"MTVFR.MI"	0	NA
+"Consumer Services"	0.333333333333333	"RCS MEDIAGROUP"	"RCS.MI"	0	NA
+"Consumer Services"	0.333333333333333	"CAIRO COMMUNICATION"	"CAI.MI"	-1	NA
+"Consumer Services"	0.333333333333333	"GAMBERO ROSSO"	"GAMB.MI"	-1	NA
+"Consumer Services"	0.333333333333333	"LEONE FILM GROUP"	"LFG.MI"	-1	NA
+"Consumer Services"	0.333333333333333	"MFE A"	"MFEA.MI"	-1	NA
+"Consumer Services"	0.333333333333333	"MONDADORI EDIT"	"MN.MI"	-1	NA
+"Consumer Services"	0.333333333333333	"MONDO TV"	"MTV.MI"	-1	NA
+"Consumer Services"	0.333333333333333	"NETWEEK"	"NTW.MI"	-1	NA
+"Consumer Services"	0.333333333333333	"I GRANDI VIAGGI"	"IGV.MI"	-2	NA
+"Consumer Services"	0.333333333333333	"IDNTT"	"IDNTT.MI"	-2	NA
+"Consumer Services"	0.333333333333333	"CALTAGIRONE EDIT"	"CED.MI"	-3	NA
 "Non-Energy Minerals"	0.333333333333333	"TENARIS"	"TEN.MI"	5	"si"
 "Non-Energy Minerals"	0.333333333333333	"CEMENTIR HOLDING"	"CEM.MI"	1	NA
 "Non-Energy Minerals"	0.333333333333333	"CALTAGIRONE"	"CALT.MI"	0	NA
 "Non-Energy Minerals"	0.333333333333333	"FRANCHI UMBERTO MARMI"	"FUM.MI"	-1	NA
 "Non-Energy Minerals"	0.333333333333333	"KME GROUP"	"KME.MI"	-1	NA
 "Non-Energy Minerals"	0.333333333333333	"BUZZI"	"BZU.MI"	-2	NA
-"Health Services"	0.25	"HEALTH ITALIA"	"HI.MI"	5	NA
-"Health Services"	0.25	"INTERNATIONAL CARE COMPANY"	"ICC.MI"	0	NA
-"Health Services"	0.25	"GAROFALO HEALTH CARE"	"GHC.MI"	-1	NA
-"Health Services"	0.25	"EUKEDOS"	"EUK.MI"	-3	NA
-"Industrial Services"	0.25	"SAIPEM"	"SPM.MI"	5	"si"
-"Industrial Services"	0.25	"GREENTHESIS"	"GTH.MI"	4	NA
-"Industrial Services"	0.25	"TREVI FIN IND"	"TFIN.MI"	4	NA
-"Industrial Services"	0.25	"FRANCHETTI"	"FCH.MI"	1	NA
-"Industrial Services"	0.25	"PLC"	"PLC.MI"	0	NA
-"Industrial Services"	0.25	"ALTEA GREEN POWER"	"AGP.MI"	-1	NA
-"Industrial Services"	0.25	"DBA GROUP"	"DBA.MI"	-1	NA
-"Industrial Services"	0.25	"MAIRE"	"MAIRE.MI"	-1	"si"
-"Industrial Services"	0.25	"WEBUILD"	"WBD.MI"	-1	"si"
-"Industrial Services"	0.25	"A.B.P. NOCIVELLI"	"ABP.MI"	-2	NA
-"Industrial Services"	0.25	"STAR7"	"STAR7.MI"	-2	NA
-"Industrial Services"	0.25	"INNOVATEC"	"INC.MI"	-3	NA
+"Process Industries"	0.272727272727273	"B.F"	"BFG.MI"	5	NA
+"Process Industries"	0.272727272727273	"SOL"	"SOL.MI"	5	NA
+"Process Industries"	0.272727272727273	"INDUSTRIE DE NORA"	"DNR.MI"	1	NA
+"Process Industries"	0.272727272727273	"GRIFAL"	"GRAL.MI"	0	NA
+"Process Industries"	0.272727272727273	"INDUSTRIE CHIMICHE FORESTALI"	"ICF.MI"	0	NA
+"Process Industries"	0.272727272727273	"MAGIS"	"MGS.MI"	0	NA
+"Process Industries"	0.272727272727273	"AQUAFIL"	"ECNL.MI"	-1	NA
+"Process Industries"	0.272727272727273	"G.M. LEATHER"	"GML.MI"	-1	NA
+"Process Industries"	0.272727272727273	"SACCHERIA F.LLI FRANCESCHETTI"	"SAC.MI"	-1	NA
+"Process Industries"	0.272727272727273	"ZIGNAGO VETRO"	"ZV.MI"	-2	NA
+"Process Industries"	0.272727272727273	"NEODECORTECH"	"NDT.MI"	-3	NA
+"Finance"	0.24	"CREDEM"	"CE.MI"	5	NA
+"Finance"	0.24	"GENERALI ASS"	"G.MI"	5	NA
+"Finance"	0.24	"BCA POP SONDRIO"	"BPSO.MI"	4	NA
+"Finance"	0.24	"NEXI"	"NEXI.MI"	4	"si"
+"Finance"	0.24	"ABITARE IN"	"ABT.MI"	3	NA
+"Finance"	0.24	"BCA PROFILO"	"PRO.MI"	3	NA
+"Finance"	0.24	"BORGOSESIA"	"BO.MI"	3	NA
+"Finance"	0.24	"UNIPOL"	"UNI.MI"	3	"si"
+"Finance"	0.24	"EQUITA GROUP"	"EQUI.MI"	2	NA
+"Finance"	0.24	"ILLIMITY BANK"	"ILTY.MI"	2	NA
+"Finance"	0.24	"MEDIOBANCA"	"MB.MI"	2	"si"
+"Finance"	0.24	"MET.EXTRA GROUP"	"MET.MI"	2	NA
+"Finance"	0.24	"MITTEL"	"MIT.MI"	2	NA
+"Finance"	0.24	"POSTE ITALIANE"	"PST.MI"	2	"si"
+"Finance"	0.24	"UNICREDIT"	"UCG.MI"	2	"si"
+"Finance"	0.24	"AEDES"	"AEDES.MI"	1	NA
+"Finance"	0.24	"BESTBE HOLDING"	"BES.MI"	1	NA
+"Finance"	0.24	"FINECOBANK"	"FBK.MI"	1	NA
+"Finance"	0.24	"MIT SIM"	"MTS.MI"	1	NA
+"Finance"	0.24	"TAMBURI"	"TIP.MI"	1	NA
+"Finance"	0.24	"BANCA MONTE PASCHI SIENA"	"BMPS.MI"	0	NA
+"Finance"	0.24	"BANCO BPM"	"BAMI.MI"	0	"si"
+"Finance"	0.24	"BFF BANK"	"BFF.MI"	0	NA
+"Finance"	0.24	"BPER BANCA"	"BPE.MI"	0	"si"
+"Finance"	0.24	"GENERALFINANCE"	"GF.MI"	0	NA
+"Finance"	0.24	"REVO INSURANCE"	"REVO.MI"	0	NA
+"Finance"	0.24	"SOLUTIONS CAPITAL MANAGEMENT SIM"	"SCM.MI"	0	NA
+"Finance"	0.24	"VIANINI"	"VIA.MI"	0	NA
+"Finance"	0.24	"ABC COMPANY"	"ABC.MI"	-1	NA
+"Finance"	0.24	"ANIMA HOLDING"	"ANIM.MI"	-1	"si"
+"Finance"	0.24	"AZIMUT"	"AZM.MI"	-1	NA
+"Finance"	0.24	"BANCA GENERALI"	"BGN.MI"	-1	"si"
+"Finance"	0.24	"BANCA IFIS"	"IF.MI"	-1	NA
+"Finance"	0.24	"BANCA SISTEMA"	"BST.MI"	-1	NA
+"Finance"	0.24	"BCO DESIO BRIANZA"	"BDB.MI"	-1	NA
+"Finance"	0.24	"CONAFI"	"CNF.MI"	-1	NA
+"Finance"	0.24	"COPERNICO"	"COP.MI"	-1	NA
+"Finance"	0.24	"GABETTI"	"GAB.MI"	-1	NA
+"Finance"	0.24	"INTESA SANPAOLO"	"ISP.MI"	-1	"si"
+"Finance"	0.24	"PREMIA FINANCE"	"PFI.MI"	-1	NA
+"Finance"	0.24	"YOLO GROUP"	"YOLO.MI"	-1	NA
+"Finance"	0.24	"4AIM SICAF"	"AIM.MI"	-2	NA
+"Finance"	0.24	"DOVALUE"	"DOV.MI"	-2	NA
+"Finance"	0.24	"UNIPOLSAI"	"US.MI"	-2	"si"
+"Finance"	0.24	"ZEST"	"ZEST.MI"	-2	NA
+"Finance"	0.24	"BANCA MEDIOLANUM"	"BMED.MI"	-3	"si"
+"Finance"	0.24	"DIRECTA SIM"	"D.MI"	-3	NA
+"Finance"	0.24	"FIRST CAPITAL"	"FIC.MI"	-3	NA
+"Finance"	0.24	"MEVIM"	"MEV.MI"	-3	NA
+"Finance"	0.24	"BASTOGI SPA"	"B.MI"	-4	NA
+"Consumer Non-Durables"	0.227272727272727	"CENTRALE DEL LATTE D'ITALIA"	"CLI.MI"	5	NA
+"Consumer Non-Durables"	0.227272727272727	"NEWLAT FOOD"	"NWL.MI"	5	NA
+"Consumer Non-Durables"	0.227272727272727	"CAMPARI"	"CPR.MI"	3	"si"
+"Consumer Non-Durables"	0.227272727272727	"INTERCOS"	"ICOS.MI"	3	NA
+"Consumer Non-Durables"	0.227272727272727	"TOD'S"	"TOD.MI"	3	NA
+"Consumer Non-Durables"	0.227272727272727	"BIOERA"	"BIE.MI"	1	NA
+"Consumer Non-Durables"	0.227272727272727	"ITALIAN WINE BRANDS"	"IWB.MI"	1	NA
+"Consumer Non-Durables"	0.227272727272727	"VALSOIA"	"VLS.MI"	1	NA
+"Consumer Non-Durables"	0.227272727272727	"MONNALISA"	"MNL.MI"	0	NA
+"Consumer Non-Durables"	0.227272727272727	"PATTERN"	"PTR.MI"	0	NA
+"Consumer Non-Durables"	0.227272727272727	"AEFFE"	"AEF.MI"	-1	NA
+"Consumer Non-Durables"	0.227272727272727	"BRUNELLO CUCINELLI"	"BC.MI"	-1	"si"
+"Consumer Non-Durables"	0.227272727272727	"CSP INT IND CALZE"	"CSP.MI"	-1	NA
+"Consumer Non-Durables"	0.227272727272727	"GEOX"	"GEO.MI"	-1	NA
+"Consumer Non-Durables"	0.227272727272727	"IIG"	"IIG.MI"	-1	NA
+"Consumer Non-Durables"	0.227272727272727	"ITALMOBILIARE"	"ITM.MI"	-1	NA
+"Consumer Non-Durables"	0.227272727272727	"MONCLER"	"MONC.MI"	-1	"si"
+"Consumer Non-Durables"	0.227272727272727	"RATTI"	"RAT.MI"	-1	NA
+"Consumer Non-Durables"	0.227272727272727	"SALVATORE FERRAGAMO"	"SFER.MI"	-1	"si"
+"Consumer Non-Durables"	0.227272727272727	"HIGH QUALITY FOOD"	"HQF.MI"	-2	NA
+"Consumer Non-Durables"	0.227272727272727	"MASI AGRICOLA"	"MASI.MI"	-2	NA
+"Consumer Non-Durables"	0.227272727272727	"CULTI MILANO"	"CULT.MI"	-4	NA
 "Communications"	0.222222222222222	"SG COMPANY"	"SGC.MI"	3	NA
 "Communications"	0.222222222222222	"TELECOM ITALIA"	"TIT.MI"	2	"si"
 "Communications"	0.222222222222222	"UNIDATA"	"UD.MI"	2	NA
@@ -202,128 +281,49 @@
 "Communications"	0.222222222222222	"GO INTERNET"	"GO.MI"	-1	NA
 "Communications"	0.222222222222222	"INTRED"	"ITD.MI"	-1	NA
 "Communications"	0.222222222222222	"TESSELLIS"	"TSL.MI"	-3	NA
-"Finance"	0.22	"CREDEM"	"CE.MI"	5	NA
-"Finance"	0.22	"GENERALI ASS"	"G.MI"	5	NA
-"Finance"	0.22	"AEDES"	"AEDES.MI"	4	NA
-"Finance"	0.22	"BCA POP SONDRIO"	"BPSO.MI"	4	NA
-"Finance"	0.22	"NEXI"	"NEXI.MI"	4	"si"
-"Finance"	0.22	"ABITARE IN"	"ABT.MI"	3	NA
-"Finance"	0.22	"BCA PROFILO"	"PRO.MI"	3	NA
-"Finance"	0.22	"BORGOSESIA"	"BO.MI"	3	NA
-"Finance"	0.22	"UNIPOL"	"UNI.MI"	3	"si"
-"Finance"	0.22	"EQUITA GROUP"	"EQUI.MI"	2	NA
-"Finance"	0.22	"ILLIMITY BANK"	"ILTY.MI"	2	NA
-"Finance"	0.22	"MEDIOBANCA"	"MB.MI"	2	"si"
-"Finance"	0.22	"MET.EXTRA GROUP"	"MET.MI"	2	NA
-"Finance"	0.22	"MITTEL"	"MIT.MI"	2	NA
-"Finance"	0.22	"POSTE ITALIANE"	"PST.MI"	2	"si"
-"Finance"	0.22	"UNICREDIT"	"UCG.MI"	2	"si"
-"Finance"	0.22	"BESTBE HOLDING"	"BES.MI"	1	NA
-"Finance"	0.22	"MIT SIM"	"MTS.MI"	1	NA
-"Finance"	0.22	"TAMBURI"	"TIP.MI"	1	NA
-"Finance"	0.22	"BANCA MONTE PASCHI SIENA"	"BMPS.MI"	0	NA
-"Finance"	0.22	"BANCO BPM"	"BAMI.MI"	0	"si"
-"Finance"	0.22	"BFF BANK"	"BFF.MI"	0	NA
-"Finance"	0.22	"BPER BANCA"	"BPE.MI"	0	"si"
-"Finance"	0.22	"GENERALFINANCE"	"GF.MI"	0	NA
-"Finance"	0.22	"REVO INSURANCE"	"REVO.MI"	0	NA
-"Finance"	0.22	"SOLUTIONS CAPITAL MANAGEMENT SIM"	"SCM.MI"	0	NA
-"Finance"	0.22	"VIANINI"	"VIA.MI"	0	NA
-"Finance"	0.22	"ABC COMPANY"	"ABC.MI"	-1	NA
-"Finance"	0.22	"AZIMUT"	"AZM.MI"	-1	NA
-"Finance"	0.22	"BANCA GENERALI"	"BGN.MI"	-1	"si"
-"Finance"	0.22	"BANCA IFIS"	"IF.MI"	-1	NA
-"Finance"	0.22	"BANCA SISTEMA"	"BST.MI"	-1	NA
-"Finance"	0.22	"BCO DESIO BRIANZA"	"BDB.MI"	-1	NA
-"Finance"	0.22	"CONAFI"	"CNF.MI"	-1	NA
-"Finance"	0.22	"FINECOBANK"	"FBK.MI"	-1	NA
-"Finance"	0.22	"GABETTI"	"GAB.MI"	-1	NA
-"Finance"	0.22	"INTESA SANPAOLO"	"ISP.MI"	-1	"si"
-"Finance"	0.22	"PREMIA FINANCE"	"PFI.MI"	-1	NA
-"Finance"	0.22	"YOLO GROUP"	"YOLO.MI"	-1	NA
-"Finance"	0.22	"4AIM SICAF"	"AIM.MI"	-2	NA
-"Finance"	0.22	"BASTOGI SPA"	"B.MI"	-2	NA
-"Finance"	0.22	"DOVALUE"	"DOV.MI"	-2	NA
-"Finance"	0.22	"UNIPOLSAI"	"US.MI"	-2	"si"
-"Finance"	0.22	"ZEST"	"ZEST.MI"	-2	NA
-"Finance"	0.22	"ANIMA HOLDING"	"ANIM.MI"	-3	"si"
-"Finance"	0.22	"BANCA MEDIOLANUM"	"BMED.MI"	-3	"si"
-"Finance"	0.22	"COPERNICO"	"COP.MI"	-3	NA
-"Finance"	0.22	"DIRECTA SIM"	"D.MI"	-3	NA
-"Finance"	0.22	"FIRST CAPITAL"	"FIC.MI"	-3	NA
-"Finance"	0.22	"MEVIM"	"MEV.MI"	-3	NA
-"Process Industries"	0.181818181818182	"B.F"	"BFG.MI"	5	NA
-"Process Industries"	0.181818181818182	"SOL"	"SOL.MI"	5	NA
-"Process Industries"	0.181818181818182	"INDUSTRIE DE NORA"	"DNR.MI"	1	NA
-"Process Industries"	0.181818181818182	"GRIFAL"	"GRAL.MI"	0	NA
-"Process Industries"	0.181818181818182	"MAGIS"	"MGS.MI"	0	NA
-"Process Industries"	0.181818181818182	"AQUAFIL"	"ECNL.MI"	-1	NA
-"Process Industries"	0.181818181818182	"G.M. LEATHER"	"GML.MI"	-1	NA
-"Process Industries"	0.181818181818182	"INDUSTRIE CHIMICHE FORESTALI"	"ICF.MI"	-1	NA
-"Process Industries"	0.181818181818182	"SACCHERIA F.LLI FRANCESCHETTI"	"SAC.MI"	-1	NA
-"Process Industries"	0.181818181818182	"ZIGNAGO VETRO"	"ZV.MI"	-2	NA
-"Process Industries"	0.181818181818182	"NEODECORTECH"	"NDT.MI"	-3	NA
-"Consumer Non-Durables"	0.181818181818182	"CENTRALE DEL LATTE D'ITALIA"	"CLI.MI"	5	NA
-"Consumer Non-Durables"	0.181818181818182	"NEWLAT FOOD"	"NWL.MI"	5	NA
-"Consumer Non-Durables"	0.181818181818182	"CAMPARI"	"CPR.MI"	3	"si"
-"Consumer Non-Durables"	0.181818181818182	"INTERCOS"	"ICOS.MI"	3	NA
-"Consumer Non-Durables"	0.181818181818182	"TOD'S"	"TOD.MI"	3	NA
-"Consumer Non-Durables"	0.181818181818182	"BIOERA"	"BIE.MI"	1	NA
-"Consumer Non-Durables"	0.181818181818182	"ITALIAN WINE BRANDS"	"IWB.MI"	1	NA
-"Consumer Non-Durables"	0.181818181818182	"MONNALISA"	"MNL.MI"	0	NA
-"Consumer Non-Durables"	0.181818181818182	"PATTERN"	"PTR.MI"	0	NA
-"Consumer Non-Durables"	0.181818181818182	"VALSOIA"	"VLS.MI"	0	NA
-"Consumer Non-Durables"	0.181818181818182	"AEFFE"	"AEF.MI"	-1	NA
-"Consumer Non-Durables"	0.181818181818182	"BRUNELLO CUCINELLI"	"BC.MI"	-1	"si"
-"Consumer Non-Durables"	0.181818181818182	"CSP INT IND CALZE"	"CSP.MI"	-1	NA
-"Consumer Non-Durables"	0.181818181818182	"GEOX"	"GEO.MI"	-1	NA
-"Consumer Non-Durables"	0.181818181818182	"IIG"	"IIG.MI"	-1	NA
-"Consumer Non-Durables"	0.181818181818182	"ITALMOBILIARE"	"ITM.MI"	-1	NA
-"Consumer Non-Durables"	0.181818181818182	"MONCLER"	"MONC.MI"	-1	"si"
-"Consumer Non-Durables"	0.181818181818182	"RATTI"	"RAT.MI"	-1	NA
-"Consumer Non-Durables"	0.181818181818182	"SALVATORE FERRAGAMO"	"SFER.MI"	-1	"si"
-"Consumer Non-Durables"	0.181818181818182	"HIGH QUALITY FOOD"	"HQF.MI"	-2	NA
-"Consumer Non-Durables"	0.181818181818182	"MASI AGRICOLA"	"MASI.MI"	-2	NA
-"Consumer Non-Durables"	0.181818181818182	"CULTI MILANO"	"CULT.MI"	-4	NA
-"Technology Services"	0.0769230769230769	"ALMAWAVE"	"AIW.MI"	5	NA
-"Technology Services"	0.0769230769230769	"CY4GATE"	"CY4.MI"	5	NA
-"Technology Services"	0.0769230769230769	"NVP"	"NVP.MI"	5	NA
-"Technology Services"	0.0769230769230769	"CYBEROO"	"CYB.MI"	3	NA
-"Technology Services"	0.0769230769230769	"RELATECH"	"RLT.MI"	3	NA
-"Technology Services"	0.0769230769230769	"ALFONSINO"	"ALFO.MI"	2	NA
-"Technology Services"	0.0769230769230769	"TXT E-SOLUTIONS"	"TXT.MI"	2	NA
-"Technology Services"	0.0769230769230769	"DOXEE"	"DOX.MI"	1	NA
-"Technology Services"	0.0769230769230769	"FOS"	"FOS.MI"	1	NA
-"Technology Services"	0.0769230769230769	"IMPIANTI"	"MPT.MI"	1	NA
-"Technology Services"	0.0769230769230769	"MAPS"	"MAPS.MI"	1	NA
-"Technology Services"	0.0769230769230769	"MEGLIOQUESTO"	"MQSPA.MI"	1	NA
-"Technology Services"	0.0769230769230769	"NEOSPERIENCE"	"NSP.MI"	1	NA
-"Technology Services"	0.0769230769230769	"SOFTLAB"	"SFT.MI"	1	NA
-"Technology Services"	0.0769230769230769	"DATRIX"	"DATA.MI"	0	NA
-"Technology Services"	0.0769230769230769	"DIGITAL VALUE"	"DGV.MI"	0	NA
-"Technology Services"	0.0769230769230769	"NEUROSOFT"	"NRST.MI"	0	NA
-"Technology Services"	0.0769230769230769	"TECMA SOLUTIONS"	"TCM.MI"	0	NA
-"Technology Services"	0.0769230769230769	"TINEXTA"	"TNXT.MI"	0	"si"
-"Technology Services"	0.0769230769230769	"WIIT"	"WIIT.MI"	0	NA
-"Technology Services"	0.0769230769230769	"ALGOWATT"	"ALW.MI"	-1	NA
-"Technology Services"	0.0769230769230769	"CLEANBNB"	"CBB.MI"	-1	NA
-"Technology Services"	0.0769230769230769	"CROWDFUNDME"	"CFM.MI"	-1	NA
-"Technology Services"	0.0769230769230769	"DHH"	"DHH.MI"	-1	NA
-"Technology Services"	0.0769230769230769	"DIGITAL BROS"	"DIB.MI"	-1	NA
-"Technology Services"	0.0769230769230769	"ENERGY"	"ENY.MI"	-1	NA
-"Technology Services"	0.0769230769230769	"EXPERT.AI"	"EXAI.MI"	-1	NA
-"Technology Services"	0.0769230769230769	"GIGLIO GROUP"	"GG.MI"	-1	NA
-"Technology Services"	0.0769230769230769	"GROWENS"	"GROW.MI"	-1	NA
-"Technology Services"	0.0769230769230769	"IT WAY"	"ITW.MI"	-1	NA
-"Technology Services"	0.0769230769230769	"ROCKET SHARING COMPANY"	"RKT.MI"	-1	NA
-"Technology Services"	0.0769230769230769	"SOSTRAVEL.COM"	"SOS.MI"	-1	NA
-"Technology Services"	0.0769230769230769	"UCAPITAL24"	"U24.MI"	-1	NA
-"Technology Services"	0.0769230769230769	"VANTEA SMART"	"VNT.MI"	-1	NA
-"Technology Services"	0.0769230769230769	"SIAV"	"SIAV.MI"	-2	NA
-"Technology Services"	0.0769230769230769	"TRIBOO"	"TB.MI"	-2	NA
-"Technology Services"	0.0769230769230769	"FINANZA.TECH"	"FTC.MI"	-3	NA
-"Technology Services"	0.0769230769230769	"RETI"	"RETI.MI"	-3	NA
-"Technology Services"	0.0769230769230769	"EXPRIVIA"	"XPR.MI"	-5	NA
+"Technology Services"	0.102564102564103	"ALMAWAVE"	"AIW.MI"	5	NA
+"Technology Services"	0.102564102564103	"CY4GATE"	"CY4.MI"	5	NA
+"Technology Services"	0.102564102564103	"NVP"	"NVP.MI"	5	NA
+"Technology Services"	0.102564102564103	"CYBEROO"	"CYB.MI"	3	NA
+"Technology Services"	0.102564102564103	"RELATECH"	"RLT.MI"	3	NA
+"Technology Services"	0.102564102564103	"ALFONSINO"	"ALFO.MI"	2	NA
+"Technology Services"	0.102564102564103	"TXT E-SOLUTIONS"	"TXT.MI"	2	NA
+"Technology Services"	0.102564102564103	"DOXEE"	"DOX.MI"	1	NA
+"Technology Services"	0.102564102564103	"FOS"	"FOS.MI"	1	NA
+"Technology Services"	0.102564102564103	"IMPIANTI"	"MPT.MI"	1	NA
+"Technology Services"	0.102564102564103	"MAPS"	"MAPS.MI"	1	NA
+"Technology Services"	0.102564102564103	"MEGLIOQUESTO"	"MQSPA.MI"	1	NA
+"Technology Services"	0.102564102564103	"NEOSPERIENCE"	"NSP.MI"	1	NA
+"Technology Services"	0.102564102564103	"SOFTLAB"	"SFT.MI"	1	NA
+"Technology Services"	0.102564102564103	"DATRIX"	"DATA.MI"	0	NA
+"Technology Services"	0.102564102564103	"DIGITAL VALUE"	"DGV.MI"	0	NA
+"Technology Services"	0.102564102564103	"NEUROSOFT"	"NRST.MI"	0	NA
+"Technology Services"	0.102564102564103	"ROCKET SHARING COMPANY"	"RKT.MI"	0	NA
+"Technology Services"	0.102564102564103	"TECMA SOLUTIONS"	"TCM.MI"	0	NA
+"Technology Services"	0.102564102564103	"TINEXTA"	"TNXT.MI"	0	"si"
+"Technology Services"	0.102564102564103	"WIIT"	"WIIT.MI"	0	NA
+"Technology Services"	0.102564102564103	"ALGOWATT"	"ALW.MI"	-1	NA
+"Technology Services"	0.102564102564103	"CLEANBNB"	"CBB.MI"	-1	NA
+"Technology Services"	0.102564102564103	"CROWDFUNDME"	"CFM.MI"	-1	NA
+"Technology Services"	0.102564102564103	"DHH"	"DHH.MI"	-1	NA
+"Technology Services"	0.102564102564103	"DIGITAL BROS"	"DIB.MI"	-1	NA
+"Technology Services"	0.102564102564103	"ENERGY"	"ENY.MI"	-1	NA
+"Technology Services"	0.102564102564103	"EXPERT.AI"	"EXAI.MI"	-1	NA
+"Technology Services"	0.102564102564103	"GIGLIO GROUP"	"GG.MI"	-1	NA
+"Technology Services"	0.102564102564103	"GROWENS"	"GROW.MI"	-1	NA
+"Technology Services"	0.102564102564103	"IT WAY"	"ITW.MI"	-1	NA
+"Technology Services"	0.102564102564103	"SOSTRAVEL.COM"	"SOS.MI"	-1	NA
+"Technology Services"	0.102564102564103	"UCAPITAL24"	"U24.MI"	-1	NA
+"Technology Services"	0.102564102564103	"VANTEA SMART"	"VNT.MI"	-1	NA
+"Technology Services"	0.102564102564103	"SIAV"	"SIAV.MI"	-2	NA
+"Technology Services"	0.102564102564103	"TRIBOO"	"TB.MI"	-2	NA
+"Technology Services"	0.102564102564103	"FINANZA.TECH"	"FTC.MI"	-3	NA
+"Technology Services"	0.102564102564103	"RETI"	"RETI.MI"	-3	NA
+"Technology Services"	0.102564102564103	"EXPRIVIA"	"XPR.MI"	-5	NA
+"Health Services"	0	"HEALTH ITALIA"	"HI.MI"	5	NA
+"Health Services"	0	"INTERNATIONAL CARE COMPANY"	"ICC.MI"	0	NA
+"Health Services"	0	"EUKEDOS"	"EUK.MI"	-2	NA
+"Health Services"	0	"GAROFALO HEALTH CARE"	"GHC.MI"	-3	NA
 NA	0	NA	"LLY.DE"	4	NA
 NA	0	NA	"IGD.MI"	3	NA
 NA	0	NA	"STMMI.MI"	0	NA
@@ -337,23 +337,23 @@ NA	0	NA	"NOV.DE"	-2	NA
 "Distribution Services"	-0.375	"SESA"	"SES.MI"	-1	NA
 "Distribution Services"	-0.375	"SOLID WORLD GROUP"	"S3D.MI"	-1	NA
 "Distribution Services"	-0.375	"COMPAGNIA DEI CARAIBI"	"TIME.MI"	-4	NA
-"Utilities"	-0.65	"GAS PLUS"	"GSP.MI"	5	NA
-"Utilities"	-0.65	"ESI"	"ESIGM.MI"	2	NA
-"Utilities"	-0.65	"EVISO"	"EVISO.MI"	2	NA
-"Utilities"	-0.65	"ENEL"	"ENEL.MI"	1	"si"
-"Utilities"	-0.65	"ERG"	"ERG.MI"	1	"si"
-"Utilities"	-0.65	"FRENDY ENERGY"	"FRE.MI"	0	NA
-"Utilities"	-0.65	"A2A"	"A2A.MI"	-1	"si"
-"Utilities"	-0.65	"ACINQUE"	"AC5.MI"	-1	NA
-"Utilities"	-0.65	"ALERION"	"ARN.MI"	-1	NA
-"Utilities"	-0.65	"ASCOPIAVE"	"ASC.MI"	-1	NA
-"Utilities"	-0.65	"EDISON R"	"EDNR.MI"	-1	NA
-"Utilities"	-0.65	"HERA"	"HER.MI"	-1	"si"
-"Utilities"	-0.65	"SERI INDUSTRIAL"	"SERI.MI"	-1	NA
-"Utilities"	-0.65	"ACEA"	"ACE.MI"	-2	"si"
-"Utilities"	-0.65	"ECOSUNTEK"	"ECK.MI"	-2	NA
-"Utilities"	-0.65	"SNAM"	"SRG.MI"	-2	"si"
-"Utilities"	-0.65	"TERNA"	"TRN.MI"	-2	"si"
-"Utilities"	-0.65	"INIZIATIVE BRESCIANE"	"IB.MI"	-3	NA
-"Utilities"	-0.65	"IREN"	"IRE.MI"	-3	"si"
-"Utilities"	-0.65	"ITALGAS"	"IG.MI"	-3	"si"
+"Utilities"	-0.45	"GAS PLUS"	"GSP.MI"	5	NA
+"Utilities"	-0.45	"ESI"	"ESIGM.MI"	2	NA
+"Utilities"	-0.45	"EVISO"	"EVISO.MI"	2	NA
+"Utilities"	-0.45	"ENEL"	"ENEL.MI"	1	"si"
+"Utilities"	-0.45	"ERG"	"ERG.MI"	1	"si"
+"Utilities"	-0.45	"ECOSUNTEK"	"ECK.MI"	0	NA
+"Utilities"	-0.45	"FRENDY ENERGY"	"FRE.MI"	0	NA
+"Utilities"	-0.45	"A2A"	"A2A.MI"	-1	"si"
+"Utilities"	-0.45	"ACINQUE"	"AC5.MI"	-1	NA
+"Utilities"	-0.45	"ALERION"	"ARN.MI"	-1	NA
+"Utilities"	-0.45	"ASCOPIAVE"	"ASC.MI"	-1	NA
+"Utilities"	-0.45	"EDISON R"	"EDNR.MI"	-1	NA
+"Utilities"	-0.45	"HERA"	"HER.MI"	-1	"si"
+"Utilities"	-0.45	"IREN"	"IRE.MI"	-1	"si"
+"Utilities"	-0.45	"SERI INDUSTRIAL"	"SERI.MI"	-1	NA
+"Utilities"	-0.45	"ACEA"	"ACE.MI"	-2	"si"
+"Utilities"	-0.45	"SNAM"	"SRG.MI"	-2	"si"
+"Utilities"	-0.45	"TERNA"	"TRN.MI"	-2	"si"
+"Utilities"	-0.45	"INIZIATIVE BRESCIANE"	"IB.MI"	-3	NA
+"Utilities"	-0.45	"ITALGAS"	"IG.MI"	-3	"si"

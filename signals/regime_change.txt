@@ -1,14 +1,14 @@
 "name"	"ticker"	"sector"	"marginabile"	"date_regime_change"	"rrg"
+"CELLULARLINE"	"CELL.MI"	"Consumer Durables"	NA	2026-12-28	1
+"ECOSUNTEK"	"ECK.MI"	"Utilities"	NA	2026-12-28	1
 "MAIRE"	"MAIRE.MI"	"Industrial Services"	"si"	2026-12-22	-1
-"CELLULARLINE"	"CELL.MI"	"Consumer Durables"	NA	2026-12-21	1
-"GISMONDI 1754"	"GIS.MI"	"Consumer Durables"	NA	2026-12-21	1
-"MATICA FINTEC"	"MFT.MI"	"Electronic Technology"	NA	2026-12-18	1
 "CENTRALE DEL LATTE D'ITALIA"	"CLI.MI"	"Consumer Non-Durables"	NA	2026-12-16	1
+"CAREL INDUSTRIES"	"CRL.MI"	"Producer Manufacturing"	NA	2026-12-16	1
 "LUVE"	"LUVE.MI"	"Producer Manufacturing"	NA	2026-12-16	1
 "SANLORENZO"	"SL.MI"	"Consumer Durables"	NA	2026-12-16	1
-"LEONARDO"	"LDO.MI"	"Electronic Technology"	"si"	2026-12-16	-1
 "BANCA MONTE PASCHI SIENA"	"BMPS.MI"	"Finance"	NA	2026-12-11	1
 "NEXI"	"NEXI.MI"	"Finance"	"si"	2026-12-11	1
+"LEONARDO"	"LDO.MI"	"Electronic Technology"	"si"	2026-12-10	1
 "UNIPOL"	"UNI.MI"	"Finance"	"si"	2026-12-09	1
 "BREMBO"	"BRE.MI"	"Producer Manufacturing"	"si"	2026-12-02	0
 "BANCO BPM"	"BAMI.MI"	"Finance"	"si"	2026-11-26	-1
@@ -27,7 +27,6 @@
 "EQUITA GROUP"	"EQUI.MI"	"Finance"	NA	2026-11-16	1
 "ESPRINET"	"PRT.MI"	"Distribution Services"	"si"	2026-11-16	1
 "ENAV"	"ENAV.MI"	"Transportation"	"si"	2026-11-13	1
-"ENERVIT"	"ENV.MI"	"Health Technology"	NA	2026-11-12	1
 "PHARMANUTRA"	"PHN.MI"	"Health Technology"	NA	2026-11-10	1
 "ERREDUE"	"RDUE.MI"	"Producer Manufacturing"	NA	2026-11-10	1
 "NEWLAT FOOD"	"NWL.MI"	"Consumer Non-Durables"	NA	2026-11-09	1
