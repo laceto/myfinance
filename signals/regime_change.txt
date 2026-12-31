@@ -1,7 +1,6 @@
 "name"	"ticker"	"sector"	"marginabile"	"date_regime_change"	"rrg"
 "CELLULARLINE"	"CELL.MI"	"Consumer Durables"	NA	2026-12-28	1
 "ECOSUNTEK"	"ECK.MI"	"Utilities"	NA	2026-12-28	1
-"MAIRE"	"MAIRE.MI"	"Industrial Services"	"si"	2026-12-22	-1
 "CENTRALE DEL LATTE D'ITALIA"	"CLI.MI"	"Consumer Non-Durables"	NA	2026-12-16	1
 "CAREL INDUSTRIES"	"CRL.MI"	"Producer Manufacturing"	NA	2026-12-16	1
 "LUVE"	"LUVE.MI"	"Producer Manufacturing"	NA	2026-12-16	1
@@ -20,7 +19,6 @@
 "SNAM"	"SRG.MI"	"Utilities"	"si"	2026-11-25	-1
 "TERNA"	"TRN.MI"	"Utilities"	"si"	2026-11-25	-1
 "MET.EXTRA GROUP"	"MET.MI"	"Finance"	NA	2026-11-24	1
-"EVISO"	"EVISO.MI"	"Utilities"	NA	2026-11-23	1
 "PLANETEL"	"PLN.MI"	"Communications"	NA	2026-11-20	1
 "AVIO"	"AVIO.MI"	"Electronic Technology"	NA	2026-11-17	1
 "SOGEFI"	"SGF.MI"	"Producer Manufacturing"	NA	2026-11-17	1
@@ -97,6 +95,7 @@ NA	"LLY.DE"	NA	NA	2026-04-29	1
 "BCA POP SONDRIO"	"BPSO.MI"	"Finance"	NA	2024-11-14	1
 NA	"IGD.MI"	NA	NA	2024-11-14	1
 "UNIEURO"	"UNIR.MI"	"Retail Trade"	"si"	2024-11-08	1
+"MAIRE"	"MAIRE.MI"	"Industrial Services"	"si"	2024-11-06	1
 "RELATECH"	"RLT.MI"	"Technology Services"	NA	2024-11-05	1
 "NVP"	"NVP.MI"	"Technology Services"	NA	2024-10-01	1
 "TELECOM ITALIA"	"TIT.MI"	"Communications"	"si"	2024-08-05	1
