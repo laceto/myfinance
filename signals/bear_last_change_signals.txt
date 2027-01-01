@@ -1,10 +1,10 @@
 "rrg"	"ticker"	"name"	"marginabile"	"last_day_score"	"date_last_change"
+NA	"BAMI.MI"	"BANCO BPM"	"si"	2	2026-12-30
 NA	"ANIM.MI"	"ANIMA HOLDING"	"si"	-3	2026-12-29
 NA	"JUVE.MI"	"JUVENTUS FC"	"si"	1	2026-12-29
 NA	"BSS.MI"	"BIESSE"	"si"	1	2026-12-29
 NA	"IRE.MI"	"IREN"	"si"	-1	2026-12-28
 NA	"HER.MI"	"HERA"	"si"	-1	2026-12-23
-NA	"BAMI.MI"	"BANCO BPM"	"si"	0	2026-12-22
 NA	"ENEL.MI"	"ENEL"	"si"	1	2026-12-22
 NA	"DIA.MI"	"DIASORIN"	"si"	3	2026-12-22
 NA	"BRE.MI"	"BREMBO"	"si"	-1	2026-12-21
